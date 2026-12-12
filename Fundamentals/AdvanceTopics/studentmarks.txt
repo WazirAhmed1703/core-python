@@ -1,0 +1,5 @@
+Nabeel:90,80,70,40
+Abdullah:90,98,99,96
+Jeshan:70,50,90,70
+Wazir:60,61,62,63
+Mohammad Ahmed:90,99,99,98
