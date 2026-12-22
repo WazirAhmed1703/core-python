@@ -1,0 +1,276 @@
+assignment_id,employee_id,project_name,project_role,hours_worked,project_status
+A0001,1199,Reporting Dashboard,Developer,145,On Hold
+A0002,1190,Reporting Dashboard,Lead,141,In Progress
+A0003,1092,Data Migration,Lead,146,On Hold
+A0004,1092,Data Migration,Analyst,90,Completed
+A0005,1021,Customer Analytics,Analyst,59,In Progress
+A0006,1021,Claims Portal,Analyst,94,Completed
+A0007,1033,Reporting Dashboard,Lead,34,In Progress
+A0008,1010,Policy Automation,Tester,67,In Progress
+A0009,1010,API Integration,Lead,182,On Hold
+A0010,1193,Claims Portal,Developer,48,In Progress
+A0011,1193,Policy Automation,Lead,38,In Progress
+A0012,1193,Policy Automation,Lead,124,In Progress
+A0013,1052,Reporting Dashboard,Analyst,194,Completed
+A0014,1052,Customer Analytics,Lead,80,On Hold
+A0015,1161,Reporting Dashboard,Lead,185,Completed
+A0016,1075,Data Migration,Tester,124,On Hold
+A0017,1175,Customer Analytics,Developer,83,Completed
+A0018,1175,Data Migration,Lead,30,On Hold
+A0019,1132,Data Migration,Lead,113,On Hold
+A0020,1132,API Integration,Tester,56,Completed
+A0021,1132,API Integration,Developer,24,On Hold
+A0022,1007,Customer Analytics,Lead,195,Completed
+A0023,1007,Policy Automation,Tester,128,Completed
+A0024,1113,API Integration,Lead,52,On Hold
+A0025,1017,Customer Analytics,Analyst,100,Completed
+A0026,1150,Policy Automation,Analyst,51,Completed
+A0027,1150,Customer Analytics,Tester,50,In Progress
+A0028,1100,Customer Analytics,Developer,139,Completed
+A0029,1169,Customer Analytics,Analyst,142,Completed
+A0030,1108,Data Migration,Tester,60,Completed
+A0031,1108,Policy Automation,Analyst,40,In Progress
+A0032,1071,Data Migration,Tester,88,On Hold
+A0033,1138,Data Migration,Developer,196,Completed
+A0034,1173,Claims Portal,Analyst,75,On Hold
+A0035,1028,Customer Analytics,Tester,129,On Hold
+A0036,1128,Reporting Dashboard,Tester,90,Completed
+A0037,1035,Customer Analytics,Lead,110,On Hold
+A0038,1097,Claims Portal,Tester,96,Completed
+A0039,1097,API Integration,Developer,91,Completed
+A0040,1163,Claims Portal,Developer,144,On Hold
+A0041,1163,Reporting Dashboard,Analyst,25,On Hold
+A0042,1163,Claims Portal,Tester,26,Completed
+A0043,1086,Policy Automation,Analyst,145,In Progress
+A0044,1086,Policy Automation,Analyst,193,Completed
+A0045,1086,Data Migration,Lead,99,In Progress
+A0046,1125,Customer Analytics,Developer,174,On Hold
+A0047,1125,Policy Automation,Developer,84,On Hold
+A0048,1118,Claims Portal,Developer,141,Completed
+A0049,1137,Claims Portal,Developer,122,Completed
+A0050,1137,Reporting Dashboard,Lead,128,Completed
+A0051,1184,Data Migration,Tester,80,Completed
+A0052,1119,Customer Analytics,Lead,183,Completed
+A0053,1063,Policy Automation,Tester,86,On Hold
+A0054,1044,Data Migration,Lead,155,On Hold
+A0055,1044,Reporting Dashboard,Tester,186,In Progress
+A0056,1044,Data Migration,Developer,34,Completed
+A0057,1034,Data Migration,Tester,80,In Progress
+A0058,1185,Reporting Dashboard,Analyst,108,On Hold
+A0059,1185,Claims Portal,Developer,75,In Progress
+A0060,1185,Policy Automation,Tester,116,On Hold
+A0061,1022,API Integration,Analyst,150,Completed
+A0062,1022,Customer Analytics,Lead,178,In Progress
+A0063,1194,Claims Portal,Analyst,158,On Hold
+A0064,1006,API Integration,Analyst,51,On Hold
+A0065,1045,Customer Analytics,Tester,81,Completed
+A0066,1045,Claims Portal,Tester,198,In Progress
+A0067,1002,Reporting Dashboard,Tester,128,On Hold
+A0068,1077,Claims Portal,Tester,101,On Hold
+A0069,1058,Claims Portal,Lead,41,In Progress
+A0070,1058,Reporting Dashboard,Tester,146,In Progress
+A0071,1070,Reporting Dashboard,Analyst,132,Completed
+A0072,1070,Customer Analytics,Tester,143,In Progress
+A0073,1123,Policy Automation,Analyst,98,In Progress
+A0074,1123,API Integration,Tester,20,Completed
+A0075,1147,Reporting Dashboard,Analyst,114,On Hold
+A0076,1037,Claims Portal,Developer,41,On Hold
+A0077,1037,Claims Portal,Analyst,84,In Progress
+A0078,1090,API Integration,Tester,171,Completed
+A0079,1110,Customer Analytics,Analyst,125,Completed
+A0080,1110,Policy Automation,Analyst,90,In Progress
+A0081,1082,Policy Automation,Lead,154,In Progress
+A0082,1047,Data Migration,Developer,133,Completed
+A0083,1167,Data Migration,Analyst,20,On Hold
+A0084,1003,Policy Automation,Tester,81,In Progress
+A0085,1114,Data Migration,Tester,142,On Hold
+A0086,1053,API Integration,Tester,188,In Progress
+A0087,1195,Claims Portal,Analyst,23,In Progress
+A0088,1008,Claims Portal,Analyst,30,In Progress
+A0089,1115,Claims Portal,Developer,186,In Progress
+A0090,1115,Policy Automation,Analyst,81,On Hold
+A0091,1061,Claims Portal,Developer,131,On Hold
+A0092,1061,Data Migration,Tester,34,In Progress
+A0093,1152,Policy Automation,Developer,121,On Hold
+A0094,1152,Claims Portal,Developer,147,Completed
+A0095,1152,API Integration,Analyst,74,On Hold
+A0096,1200,Reporting Dashboard,Lead,91,Completed
+A0097,1200,Claims Portal,Developer,140,Completed
+A0098,1200,Reporting Dashboard,Developer,196,In Progress
+A0099,1179,Data Migration,Developer,132,In Progress
+A0100,1129,Reporting Dashboard,Developer,132,On Hold
+A0101,1121,Policy Automation,Lead,147,Completed
+A0102,1136,Claims Portal,Lead,106,Completed
+A0103,1136,Reporting Dashboard,Developer,64,On Hold
+A0104,1171,Claims Portal,Lead,102,Completed
+A0105,1142,Reporting Dashboard,Lead,44,Completed
+A0106,1062,Policy Automation,Tester,155,On Hold
+A0107,1064,Data Migration,Analyst,26,In Progress
+A0108,1180,Reporting Dashboard,Developer,189,Completed
+A0109,1144,API Integration,Lead,126,On Hold
+A0110,1144,API Integration,Analyst,28,Completed
+A0111,1144,Customer Analytics,Analyst,198,On Hold
+A0112,1166,Claims Portal,Tester,136,On Hold
+A0113,1166,Reporting Dashboard,Analyst,103,On Hold
+A0114,1166,Claims Portal,Analyst,151,In Progress
+A0115,1107,Data Migration,Lead,31,Completed
+A0116,1107,Data Migration,Analyst,110,Completed
+A0117,1107,Policy Automation,Developer,62,Completed
+A0118,1027,API Integration,Lead,140,In Progress
+A0119,1134,Claims Portal,Tester,137,On Hold
+A0120,1054,Policy Automation,Tester,166,In Progress
+A0121,1054,Reporting Dashboard,Analyst,90,Completed
+A0122,1054,Reporting Dashboard,Lead,112,Completed
+A0123,1031,API Integration,Tester,108,On Hold
+A0124,1031,Reporting Dashboard,Developer,182,On Hold
+A0125,1031,Data Migration,Developer,48,In Progress
+A0126,1065,Reporting Dashboard,Developer,184,In Progress
+A0127,1186,Customer Analytics,Lead,37,Completed
+A0128,1026,Customer Analytics,Tester,79,On Hold
+A0129,1026,Policy Automation,Developer,174,On Hold
+A0130,1174,Reporting Dashboard,Tester,29,Completed
+A0131,1105,API Integration,Lead,102,Completed
+A0132,1105,Reporting Dashboard,Developer,171,Completed
+A0133,1067,Policy Automation,Analyst,91,Completed
+A0134,1140,Data Migration,Lead,86,On Hold
+A0135,1160,Reporting Dashboard,Developer,96,Completed
+A0136,1117,Claims Portal,Tester,20,Completed
+A0137,1117,API Integration,Lead,35,On Hold
+A0138,1073,Claims Portal,Analyst,164,Completed
+A0139,1073,Policy Automation,Tester,52,In Progress
+A0140,1073,Reporting Dashboard,Developer,73,On Hold
+A0141,1188,Claims Portal,Lead,156,In Progress
+A0142,1156,Reporting Dashboard,Developer,20,On Hold
+A0143,1069,Policy Automation,Analyst,157,In Progress
+A0144,1080,Data Migration,Lead,161,Completed
+A0145,1060,Policy Automation,Tester,93,Completed
+A0146,1060,Reporting Dashboard,Developer,107,Completed
+A0147,1130,Claims Portal,Analyst,134,Completed
+A0148,1078,Data Migration,Lead,25,On Hold
+A0149,1078,API Integration,Tester,159,On Hold
+A0150,1036,Data Migration,Developer,167,In Progress
+A0151,1036,Reporting Dashboard,Developer,150,In Progress
+A0152,1036,API Integration,Analyst,164,In Progress
+A0153,1079,API Integration,Lead,69,Completed
+A0154,1079,Policy Automation,Analyst,126,In Progress
+A0155,1005,Data Migration,Lead,69,In Progress
+A0156,1005,Reporting Dashboard,Tester,103,In Progress
+A0157,1087,API Integration,Tester,160,On Hold
+A0158,1087,API Integration,Tester,38,In Progress
+A0159,1087,API Integration,Tester,161,Completed
+A0160,1098,API Integration,Tester,191,On Hold
+A0161,1191,API Integration,Developer,55,Completed
+A0162,1153,API Integration,Lead,194,In Progress
+A0163,1153,Claims Portal,Tester,52,Completed
+A0164,1153,API Integration,Developer,91,On Hold
+A0165,1089,Claims Portal,Analyst,193,On Hold
+A0166,1089,API Integration,Lead,35,In Progress
+A0167,1089,Policy Automation,Developer,42,Completed
+A0168,1120,Reporting Dashboard,Analyst,116,In Progress
+A0169,1057,Customer Analytics,Lead,48,Completed
+A0170,1043,Claims Portal,Tester,53,On Hold
+A0171,1043,Claims Portal,Analyst,97,On Hold
+A0172,1040,Claims Portal,Lead,57,Completed
+A0173,1046,Claims Portal,Tester,132,Completed
+A0174,1196,Customer Analytics,Lead,153,Completed
+A0175,1049,Claims Portal,Developer,116,In Progress
+A0176,1049,Policy Automation,Analyst,95,On Hold
+A0177,1049,Policy Automation,Lead,165,Completed
+A0178,1159,Reporting Dashboard,Lead,60,Completed
+A0179,1085,Customer Analytics,Lead,77,In Progress
+A0180,1157,Customer Analytics,Developer,108,On Hold
+A0181,1072,API Integration,Tester,25,Completed
+A0182,1051,Customer Analytics,Analyst,83,Completed
+A0183,1004,Claims Portal,Lead,123,On Hold
+A0184,1131,Reporting Dashboard,Developer,80,On Hold
+A0185,1131,Reporting Dashboard,Analyst,99,On Hold
+A0186,1131,API Integration,Developer,96,In Progress
+A0187,1074,Customer Analytics,Tester,131,Completed
+A0188,1145,Data Migration,Tester,49,On Hold
+A0189,1059,API Integration,Lead,53,In Progress
+A0190,1059,Data Migration,Lead,129,On Hold
+A0191,1059,Customer Analytics,Analyst,125,In Progress
+A0192,1178,Data Migration,Lead,105,Completed
+A0193,1178,Policy Automation,Developer,83,On Hold
+A0194,1178,Customer Analytics,Lead,133,On Hold
+A0195,1012,Data Migration,Analyst,86,On Hold
+A0196,1012,Data Migration,Tester,79,On Hold
+A0197,1012,Customer Analytics,Developer,190,On Hold
+A0198,1094,Customer Analytics,Developer,193,On Hold
+A0199,1094,Data Migration,Tester,20,In Progress
+A0200,1094,Reporting Dashboard,Lead,196,In Progress
+A0201,1081,Policy Automation,Tester,135,On Hold
+A0202,1172,Reporting Dashboard,Analyst,30,On Hold
+A0203,1020,Data Migration,Developer,140,Completed
+A0204,1020,Customer Analytics,Developer,84,In Progress
+A0205,1001,Data Migration,Tester,49,In Progress
+A0206,1013,Customer Analytics,Tester,166,In Progress
+A0207,1013,Claims Portal,Lead,84,Completed
+A0208,1148,API Integration,Tester,106,In Progress
+A0209,1095,Reporting Dashboard,Lead,179,Completed
+A0210,1095,Policy Automation,Developer,79,Completed
+A0211,1122,API Integration,Tester,134,On Hold
+A0212,1122,API Integration,Developer,118,In Progress
+A0213,1122,Reporting Dashboard,Developer,24,In Progress
+A0214,1039,Reporting Dashboard,Developer,113,Completed
+A0215,1039,API Integration,Tester,34,On Hold
+A0216,1039,Customer Analytics,Tester,126,In Progress
+A0217,1091,Policy Automation,Lead,158,In Progress
+A0218,1091,Claims Portal,Lead,164,Completed
+A0219,1091,Policy Automation,Analyst,22,In Progress
+A0220,1139,Policy Automation,Analyst,49,Completed
+A0221,1162,Reporting Dashboard,Analyst,70,Completed
+A0222,1162,API Integration,Tester,101,In Progress
+A0223,1162,Claims Portal,Analyst,101,Completed
+A0224,1042,API Integration,Developer,27,In Progress
+A0225,1133,Customer Analytics,Analyst,90,In Progress
+A0226,1181,API Integration,Tester,69,On Hold
+A0227,1015,Reporting Dashboard,Lead,136,Completed
+A0228,1099,API Integration,Tester,148,Completed
+A0229,1112,Reporting Dashboard,Lead,199,On Hold
+A0230,1111,Data Migration,Analyst,173,On Hold
+A0231,1165,Data Migration,Lead,197,In Progress
+A0232,1168,Data Migration,Tester,168,In Progress
+A0233,1126,Policy Automation,Lead,75,On Hold
+A0234,1019,Data Migration,Analyst,148,In Progress
+A0235,1019,Policy Automation,Tester,30,On Hold
+A0236,1019,API Integration,Tester,61,In Progress
+A0237,1083,API Integration,Tester,49,Completed
+A0238,1083,Data Migration,Lead,135,Completed
+A0239,1023,Reporting Dashboard,Lead,42,Completed
+A0240,1023,Data Migration,Tester,186,On Hold
+A0241,1164,Customer Analytics,Developer,185,In Progress
+A0242,1189,Data Migration,Tester,48,On Hold
+A0243,1192,Customer Analytics,Analyst,113,Completed
+A0244,1055,API Integration,Analyst,126,Completed
+A0245,1055,API Integration,Lead,171,Completed
+A0246,1025,Data Migration,Lead,68,In Progress
+A0247,1056,Data Migration,Developer,125,Completed
+A0248,1056,API Integration,Developer,123,Completed
+A0249,1141,Policy Automation,Tester,133,On Hold
+A0250,1016,Claims Portal,Tester,82,On Hold
+A0251,1016,Customer Analytics,Lead,39,On Hold
+A0252,1014,Customer Analytics,Lead,135,Completed
+A0253,1198,Claims Portal,Lead,144,On Hold
+A0254,1050,Reporting Dashboard,Analyst,31,Completed
+A0255,1050,Customer Analytics,Lead,22,Completed
+A0256,1038,Customer Analytics,Lead,101,On Hold
+A0257,1124,Claims Portal,Analyst,52,In Progress
+A0258,1143,API Integration,Analyst,162,On Hold
+A0259,1127,Reporting Dashboard,Analyst,151,Completed
+A0260,1127,Claims Portal,Developer,142,On Hold
+A0261,1106,Data Migration,Developer,47,On Hold
+A0262,1106,Customer Analytics,Tester,69,In Progress
+A0263,1032,Claims Portal,Analyst,75,On Hold
+A0264,1032,Claims Portal,Lead,114,On Hold
+A0265,1032,Customer Analytics,Analyst,130,In Progress
+A0266,2001,Legacy Migration,Developer,104,On Hold
+A0267,2002,Legacy Migration,Developer,77,On Hold
+A0268,2003,Legacy Migration,Developer,123,On Hold
+A0269,2004,Legacy Migration,Developer,155,On Hold
+A0270,2005,Legacy Migration,Developer,25,On Hold
+A0271,2006,Legacy Migration,Developer,35,On Hold
+A0272,2007,Legacy Migration,Developer,23,On Hold
+A0273,2008,Legacy Migration,Developer,61,On Hold
+A0274,2009,Legacy Migration,Developer,168,On Hold
+A0275,2010,Legacy Migration,Developer,39,On Hold

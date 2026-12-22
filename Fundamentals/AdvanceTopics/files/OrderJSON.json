@@ -1,0 +1,1352 @@
+[
+  {
+    "order_id": "O0001",
+    "customer_id": "C022",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2025-01-26",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0002",
+    "customer_id": "C085",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 799,
+    "order_date": "2026-04-06",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0003",
+    "customer_id": "C022",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2025-05-12",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0004",
+    "customer_id": "C060",
+    "product": "Laptop",
+    "quantity": 4,
+    "unit_price": 54999,
+    "order_date": "2026-06-17",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0005",
+    "customer_id": "C036",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-12-27",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0006",
+    "customer_id": "C031",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 1499,
+    "order_date": "2025-10-30",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0007",
+    "customer_id": "C044",
+    "product": "Laptop",
+    "quantity": 4,
+    "unit_price": 2999,
+    "order_date": "2026-08-22",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0008",
+    "customer_id": "C083",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 54999,
+    "order_date": "2025-12-25",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0009",
+    "customer_id": "C025",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2025-07-17",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0010",
+    "customer_id": "C033",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 799,
+    "order_date": "2025-05-02",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0011",
+    "customer_id": "C011",
+    "product": "Laptop",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-06-25",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0012",
+    "customer_id": "C016",
+    "product": "Tablet",
+    "quantity": 3,
+    "unit_price": 799,
+    "order_date": "2026-07-07",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0013",
+    "customer_id": "C068",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2026-01-14",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0014",
+    "customer_id": "C087",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 799,
+    "order_date": "2025-03-03",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0015",
+    "customer_id": "C053",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-09-29",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0016",
+    "customer_id": "C066",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2026-04-19",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0017",
+    "customer_id": "C068",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-08-29",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0018",
+    "customer_id": "C025",
+    "product": "Mouse",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2026-07-04",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0019",
+    "customer_id": "C040",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-01-22",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0020",
+    "customer_id": "C033",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 54999,
+    "order_date": "2026-05-25",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0021",
+    "customer_id": "C061",
+    "product": "Monitor",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2026-04-18",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0022",
+    "customer_id": "C022",
+    "product": "Tablet",
+    "quantity": 4,
+    "unit_price": 2999,
+    "order_date": "2025-04-16",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0023",
+    "customer_id": "C090",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-01-03",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0024",
+    "customer_id": "C069",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2025-11-03",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0025",
+    "customer_id": "C084",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2026-03-01",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0026",
+    "customer_id": "C046",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-08-05",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0027",
+    "customer_id": "C014",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2025-11-01",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0028",
+    "customer_id": "C076",
+    "product": "Tablet",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2025-02-08",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0029",
+    "customer_id": "C008",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-03-21",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0030",
+    "customer_id": "C067",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2026-07-14",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0031",
+    "customer_id": "C029",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 54999,
+    "order_date": "2025-10-11",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0032",
+    "customer_id": "C037",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2026-06-11",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0033",
+    "customer_id": "C010",
+    "product": "Headphones",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-10-24",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0034",
+    "customer_id": "C088",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-08-17",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0035",
+    "customer_id": "C045",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-06-29",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0036",
+    "customer_id": "C088",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-06-19",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0037",
+    "customer_id": "C048",
+    "product": "Mouse",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2026-07-12",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0038",
+    "customer_id": "C032",
+    "product": "Monitor",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2025-01-11",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0039",
+    "customer_id": "C017",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2025-08-21",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0040",
+    "customer_id": "C051",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 799,
+    "order_date": "2026-08-12",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0041",
+    "customer_id": "C031",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 1499,
+    "order_date": "2025-01-23",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0042",
+    "customer_id": "C062",
+    "product": "Tablet",
+    "quantity": 2,
+    "unit_price": 799,
+    "order_date": "2025-06-22",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0043",
+    "customer_id": "C017",
+    "product": "Tablet",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2025-02-12",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0044",
+    "customer_id": "C072",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2026-05-27",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0045",
+    "customer_id": "C002",
+    "product": "Mouse",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-01-08",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0046",
+    "customer_id": "C064",
+    "product": "Mouse",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2025-05-10",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0047",
+    "customer_id": "C038",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-03-04",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0048",
+    "customer_id": "C071",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-01-23",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0049",
+    "customer_id": "C068",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-04-20",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0050",
+    "customer_id": "C057",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-01-08",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0051",
+    "customer_id": "C044",
+    "product": "Headphones",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-04-16",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0052",
+    "customer_id": "C028",
+    "product": "Tablet",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2026-07-31",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0053",
+    "customer_id": "C085",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 799,
+    "order_date": "2025-12-13",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0054",
+    "customer_id": "C062",
+    "product": "Laptop",
+    "quantity": 3,
+    "unit_price": 5999,
+    "order_date": "2025-10-07",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0055",
+    "customer_id": "C034",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 54999,
+    "order_date": "2025-09-09",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0056",
+    "customer_id": "C046",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2025-01-26",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0057",
+    "customer_id": "C090",
+    "product": "Monitor",
+    "quantity": 4,
+    "unit_price": 24999,
+    "order_date": "2025-06-26",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0058",
+    "customer_id": "C051",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2025-06-13",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0059",
+    "customer_id": "C030",
+    "product": "Mouse",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-02-22",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0060",
+    "customer_id": "C018",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2026-02-04",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0061",
+    "customer_id": "C029",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2025-06-06",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0062",
+    "customer_id": "C088",
+    "product": "Monitor",
+    "quantity": 2,
+    "unit_price": 54999,
+    "order_date": "2026-08-15",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0063",
+    "customer_id": "C031",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-04-01",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0064",
+    "customer_id": "C001",
+    "product": "Tablet",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2025-08-16",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0065",
+    "customer_id": "C065",
+    "product": "Tablet",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-03-10",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0066",
+    "customer_id": "C043",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-12-24",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0067",
+    "customer_id": "C042",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2025-07-26",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0068",
+    "customer_id": "C060",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2026-04-27",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0069",
+    "customer_id": "C085",
+    "product": "Mouse",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2025-03-30",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0070",
+    "customer_id": "C037",
+    "product": "Headphones",
+    "quantity": 4,
+    "unit_price": 1499,
+    "order_date": "2026-05-18",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0071",
+    "customer_id": "C087",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-11-28",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0072",
+    "customer_id": "C069",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 54999,
+    "order_date": "2025-01-28",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0073",
+    "customer_id": "C020",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2025-11-19",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0074",
+    "customer_id": "C022",
+    "product": "Tablet",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2026-03-28",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0075",
+    "customer_id": "C056",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 54999,
+    "order_date": "2026-03-06",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0076",
+    "customer_id": "C050",
+    "product": "Monitor",
+    "quantity": 2,
+    "unit_price": 799,
+    "order_date": "2026-06-02",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0077",
+    "customer_id": "C082",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2025-07-01",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0078",
+    "customer_id": "C072",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-08-08",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0079",
+    "customer_id": "C062",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 799,
+    "order_date": "2025-09-18",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0080",
+    "customer_id": "C018",
+    "product": "Headphones",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2025-07-24",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0081",
+    "customer_id": "C072",
+    "product": "Tablet",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2026-05-02",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0082",
+    "customer_id": "C007",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2025-08-23",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0083",
+    "customer_id": "C054",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2026-01-05",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0084",
+    "customer_id": "C062",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 54999,
+    "order_date": "2025-02-11",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0085",
+    "customer_id": "C039",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2026-06-18",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0086",
+    "customer_id": "C041",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2026-01-27",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0087",
+    "customer_id": "C013",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 799,
+    "order_date": "2026-02-08",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0088",
+    "customer_id": "C052",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2025-11-13",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0089",
+    "customer_id": "C036",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2026-08-15",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0090",
+    "customer_id": "C062",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 2999,
+    "order_date": "2025-03-02",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0091",
+    "customer_id": "C010",
+    "product": "Tablet",
+    "quantity": 3,
+    "unit_price": 5999,
+    "order_date": "2025-03-11",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0092",
+    "customer_id": "C003",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2025-09-14",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0093",
+    "customer_id": "C048",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2025-04-06",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0094",
+    "customer_id": "C058",
+    "product": "Headphones",
+    "quantity": 4,
+    "unit_price": 1499,
+    "order_date": "2025-02-04",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0095",
+    "customer_id": "C012",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2026-08-20",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0096",
+    "customer_id": "C018",
+    "product": "Monitor",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2026-06-15",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0097",
+    "customer_id": "C081",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 799,
+    "order_date": "2025-05-11",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0098",
+    "customer_id": "C069",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 24999,
+    "order_date": "2025-09-01",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0099",
+    "customer_id": "C015",
+    "product": "Laptop",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-12-23",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0100",
+    "customer_id": "C008",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2025-11-21",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0101",
+    "customer_id": "C075",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2025-09-19",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0102",
+    "customer_id": "C066",
+    "product": "Headphones",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-11-02",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0103",
+    "customer_id": "C052",
+    "product": "Headphones",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-10-19",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0104",
+    "customer_id": "C058",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-04-25",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0105",
+    "customer_id": "C055",
+    "product": "Mouse",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2026-03-04",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0106",
+    "customer_id": "C017",
+    "product": "Monitor",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-11-29",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0107",
+    "customer_id": "C076",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2026-08-06",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0108",
+    "customer_id": "C073",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2026-06-25",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0109",
+    "customer_id": "C038",
+    "product": "Headphones",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-08-07",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0110",
+    "customer_id": "C001",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 24999,
+    "order_date": "2025-04-24",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0111",
+    "customer_id": "C066",
+    "product": "Monitor",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-09-23",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0112",
+    "customer_id": "C035",
+    "product": "Mouse",
+    "quantity": 2,
+    "unit_price": 54999,
+    "order_date": "2026-02-01",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0113",
+    "customer_id": "C059",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 799,
+    "order_date": "2025-05-17",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0114",
+    "customer_id": "C052",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2026-02-21",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0115",
+    "customer_id": "C064",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 24999,
+    "order_date": "2026-05-03",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0116",
+    "customer_id": "C010",
+    "product": "Headphones",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2025-12-03",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0117",
+    "customer_id": "C089",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-01-24",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0118",
+    "customer_id": "C044",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2026-04-10",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0119",
+    "customer_id": "C071",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-04-24",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0120",
+    "customer_id": "C018",
+    "product": "Laptop",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2025-11-22",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0121",
+    "customer_id": "C037",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-09-26",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0122",
+    "customer_id": "C043",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2025-08-30",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0123",
+    "customer_id": "C002",
+    "product": "Monitor",
+    "quantity": 4,
+    "unit_price": 54999,
+    "order_date": "2025-05-23",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0124",
+    "customer_id": "C054",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2026-07-31",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0125",
+    "customer_id": "C003",
+    "product": "Mouse",
+    "quantity": 2,
+    "unit_price": 2999,
+    "order_date": "2026-02-11",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0126",
+    "customer_id": "C058",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 2999,
+    "order_date": "2025-10-30",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0127",
+    "customer_id": "C025",
+    "product": "Laptop",
+    "quantity": 3,
+    "unit_price": 54999,
+    "order_date": "2026-05-19",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0128",
+    "customer_id": "C033",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2025-07-15",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0129",
+    "customer_id": "C083",
+    "product": "Keyboard",
+    "quantity": 1,
+    "unit_price": 5999,
+    "order_date": "2025-04-15",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0130",
+    "customer_id": "C015",
+    "product": "Monitor",
+    "quantity": 2,
+    "unit_price": 5999,
+    "order_date": "2025-02-05",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0131",
+    "customer_id": "C017",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2025-02-25",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0132",
+    "customer_id": "C085",
+    "product": "Tablet",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-06-12",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0133",
+    "customer_id": "C035",
+    "product": "Headphones",
+    "quantity": 3,
+    "unit_price": 1499,
+    "order_date": "2025-09-20",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0134",
+    "customer_id": "C077",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2025-10-31",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0135",
+    "customer_id": "C060",
+    "product": "Laptop",
+    "quantity": 3,
+    "unit_price": 5999,
+    "order_date": "2025-05-04",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0136",
+    "customer_id": "C068",
+    "product": "Laptop",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2026-01-23",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0137",
+    "customer_id": "C003",
+    "product": "Headphones",
+    "quantity": 2,
+    "unit_price": 1499,
+    "order_date": "2026-05-25",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0138",
+    "customer_id": "C037",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2026-01-03",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0139",
+    "customer_id": "C020",
+    "product": "Keyboard",
+    "quantity": 4,
+    "unit_price": 5999,
+    "order_date": "2025-02-16",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0140",
+    "customer_id": "C011",
+    "product": "Mouse",
+    "quantity": 4,
+    "unit_price": 799,
+    "order_date": "2025-12-03",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0141",
+    "customer_id": "C036",
+    "product": "Monitor",
+    "quantity": 3,
+    "unit_price": 2999,
+    "order_date": "2025-08-09",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0142",
+    "customer_id": "C079",
+    "product": "Laptop",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2026-02-26",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0143",
+    "customer_id": "C090",
+    "product": "Mouse",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2025-04-22",
+    "status": "Delivered"
+  },
+  {
+    "order_id": "O0144",
+    "customer_id": "C022",
+    "product": "Tablet",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2025-08-28",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0145",
+    "customer_id": "C042",
+    "product": "Monitor",
+    "quantity": 3,
+    "unit_price": 799,
+    "order_date": "2025-11-23",
+    "status": "Pending"
+  },
+  {
+    "order_id": "O0146",
+    "customer_id": "C006",
+    "product": "Tablet",
+    "quantity": 1,
+    "unit_price": 799,
+    "order_date": "2025-08-15",
+    "status": "Cancelled"
+  },
+  {
+    "order_id": "O0147",
+    "customer_id": "C023",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 24999,
+    "order_date": "2026-06-01",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0148",
+    "customer_id": "C088",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 24999,
+    "order_date": "2026-05-28",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0149",
+    "customer_id": "C044",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 1499,
+    "order_date": "2025-01-13",
+    "status": "Shipped"
+  },
+  {
+    "order_id": "O0150",
+    "customer_id": "C012",
+    "product": "Laptop",
+    "quantity": 1,
+    "unit_price": 54999,
+    "order_date": "2025-09-27",
+    "status": "Shipped"
+  }
+]

@@ -1,0 +1,201 @@
+employee_id,name,department,city,age,salary,joining_date,experience_years,performance_rating,projects_completed,employment_status,bonus
+1001,Arjun Das,IT,Delhi,53,103000.0,2018-10-03,11,,2,Active,16400.0
+1002,Rohan Patel,Marketing,Mumbai,52,97500.0,2021-12-12,8,2.0,4,Resigned,13600.0
+1003,Neha Das,Finance,Delhi,29,107500.0,2018-10-22,8,5.0,1,Resigned,14800.0
+1004,Rohan Singh,Operations,Delhi,23,44000.0,2026-07-04,7,5.0,17,On Leave,2800.0
+1005,Imran Khan,Finance,Bengaluru,26,73000.0,2024-07-06,10,5.0,19,Active,6200.0
+1006,Sneha Khan,Marketing,Delhi,51,115500.0,2019-08-30,7,1.0,17,Active,
+1007,Kabir Das,Sales,Mumbai,52,92500.0,2023-07-09,11,1.0,8,On Leave,15400.0
+1008,Sneha Ahmed,Operations,Kolkata,30,109500.0,2023-12-24,10,1.0,21,Active,3400.0
+1009,Rohan Patel,Operations,Delhi,47,104000.0,2020-06-05,12,3.0,11,Active,5600.0
+1010,Wazir Das,Sales,Hyderabad,45,51500.0,2022-02-16,13,3.0,2,On Leave,7100.0
+1011,Wazir Patel,Sales,Hyderabad,32,81500.0,2023-04-14,0,2.0,11,Resigned,8100.0
+1012,Aisha Khan,HR,Kolkata,52,124000.0,2018-07-06,13,2.0,23,Active,17700.0
+1013,Neha Singh,IT,Pune,46,82000.0,2021-08-02,6,3.0,21,Active,2800.0
+1014,Wazir Singh,HR,Hyderabad,47,38000.0,2022-01-18,11,1.0,23,Active,2100.0
+1015,Imran Das,Finance,Mumbai,35,95500.0,2020-02-04,4,4.0,16,On Leave,4300.0
+1016,Wazir Das,Finance,Pune,34,61000.0,2025-12-17,7,4.0,11,Active,11900.0
+1017,Rahul Singh,HR,Hyderabad,38,103500.0,2024-06-16,4,1.0,2,Active,
+1018,Priya Singh,Marketing,Kolkata,51,96000.0,2023-01-28,8,1.0,12,Resigned,15300.0
+1019,Arjun Das,Finance,Kolkata,44,97500.0,2019-03-25,9,1.0,16,On Leave,9800.0
+1020,Aarav Sharma,IT,Delhi,28,104000.0,2020-11-21,10,1.0,17,Active,13500.0
+1021,Rahul Ahmed,Operations,Pune,43,,2021-12-01,5,,15,Active,8600.0
+1022,Imran Das,IT,Hyderabad,23,68500.0,2018-09-22,4,3.0,17,Active,13000.0
+1023,Neha Das,IT,Hyderabad,31,83000.0,2026-05-11,5,3.0,13,Resigned,2800.0
+1024,Rohan Khan,Finance,Pune,41,63000.0,2019-03-25,4,3.0,8,Active,9100.0
+1025,Priya Patel,IT,Hyderabad,48,55000.0,2026-03-24,12,2.0,2,On Leave,3800.0
+1026,Aarav Khan,Marketing,Bengaluru,41,50500.0,2021-04-01,4,5.0,11,Resigned,4200.0
+1027,Arjun Sharma,HR,Bengaluru,40,120000.0,2025-12-07,4,5.0,24,Active,4500.0
+1028,Imran Ahmed,IT,Pune,26,56500.0,2025-10-24,1,4.0,21,Resigned,10300.0
+1029,Imran Sharma,IT,Mumbai,50,78000.0,2020-12-09,10,3.0,9,Resigned,12200.0
+1030,Rahul Khan,IT,Pune,57,64500.0,2020-02-11,0,1.0,1,Resigned,3600.0
+1031,Sneha Patel,Operations,Hyderabad,54,45000.0,2018-05-24,3,2.0,8,Resigned,
+1032,Neha Das,Operations,Mumbai,56,76000.0,2018-02-14,2,2.0,7,Active,11000.0
+1033,Rahul Patel,Marketing,Pune,47,39500.0,2024-09-17,9,3.0,5,Resigned,6000.0
+1034,Fatima Singh,Operations,Mumbai,37,36000.0,2019-02-01,9,5.0,2,Active,2900.0
+1035,Neha Patel,IT,Kolkata,57,75000.0,2022-07-26,4,5.0,24,Active,9300.0
+1036,Arjun Ahmed,IT,Mumbai,48,,2019-03-26,11,3.0,0,Resigned,5500.0
+1037,Fatima Singh,HR,Delhi,38,118500.0,2023-07-23,12,5.0,0,On Leave,20300.0
+1038,Rohan Das,IT,Kolkata,33,52000.0,2022-08-26,12,4.0,24,Resigned,6900.0
+1039,Wazir Das,HR,Pune,37,68000.0,2018-12-30,10,5.0,22,Active,4900.0
+1040,Priya Ahmed,Finance,Hyderabad,52,54000.0,2025-02-26,15,1.0,22,Active,7100.0
+1041,Priya Singh,Finance,Kolkata,32,42000.0,2026-02-02,2,5.0,23,Active,3300.0
+1042,Wazir Das,IT,Mumbai,41,84000.0,2018-03-09,11,1.0,5,Active,3300.0
+1043,Neha Singh,Finance,,35,85000.0,2025-04-04,5,5.0,13,On Leave,14800.0
+1044,Aarav Das,Marketing,Kolkata,54,80000.0,2020-01-28,3,2.0,16,Active,8100.0
+1045,Aarav Das,HR,Pune,40,32500.0,2025-10-30,1,1.0,21,Active,6100.0
+1046,Wazir Ahmed,IT,Pune,51,94500.0,2025-11-28,3,5.0,8,Resigned,15400.0
+1047,Arjun Singh,Sales,Hyderabad,26,90000.0,2025-03-28,8,2.0,13,Resigned,9800.0
+1048,Sneha Singh,Marketing,Bengaluru,30,104000.0,2020-05-02,0,1.0,11,Active,10500.0
+1049,Sneha Das,Sales,Bengaluru,34,50500.0,2024-06-16,5,3.0,9,Active,4100.0
+1050,Kabir Singh,Operations,Pune,53,104500.0,2022-03-19,12,2.0,11,Active,18200.0
+1051,Priya Singh,Finance,Bengaluru,41,91000.0,2024-09-18,10,1.0,7,Active,5900.0
+1052,Fatima Patel,Operations,Pune,55,85500.0,2019-02-27,15,4.0,16,Active,13100.0
+1053,Neha Ahmed,Sales,Hyderabad,26,36000.0,2026-05-30,15,1.0,20,Active,5900.0
+1054,Rohan Ahmed,Sales,Pune,24,124500.0,2020-03-21,11,3.0,1,Active,16800.0
+1055,Wazir Patel,HR,Mumbai,42,44500.0,2022-03-03,7,4.0,13,On Leave,7400.0
+1056,Imran Sharma,Operations,Bengaluru,26,78000.0,2026-02-27,13,1.0,20,Active,3500.0
+1057,Fatima Das,Finance,Pune,50,91500.0,2019-10-29,10,4.0,8,On Leave,14600.0
+1058,Rahul Singh,Marketing,Delhi,41,89500.0,2020-10-03,5,1.0,24,Active,16900.0
+1059,Fatima Das,Sales,Mumbai,48,70000.0,2019-07-18,8,5.0,24,Active,7800.0
+1060,Sneha Patel,Operations,Pune,21,41500.0,2024-04-15,13,5.0,11,Active,7200.0
+1061,Wazir Khan,Marketing,Delhi,43,89500.0,2018-04-14,10,3.0,0,Active,15200.0
+1062,Rahul Ahmed,Finance,Delhi,32,69500.0,2021-11-16,0,2.0,13,Resigned,11300.0
+1063,Sneha Ahmed,Sales,Mumbai,54,38500.0,2023-12-31,4,4.0,21,Active,7700.0
+1064,Arjun Khan,IT,Bengaluru,44,30000.0,2018-10-17,10,5.0,22,Active,2100.0
+1065,Aisha Singh,Finance,Hyderabad,28,41500.0,2018-02-16,14,2.0,17,Resigned,1300.0
+1066,Aarav Singh,IT,Bengaluru,58,43000.0,2025-01-08,15,2.0,7,Resigned,1700.0
+1067,Kabir Ahmed,Operations,Mumbai,50,105500.0,2025-05-31,11,5.0,21,Active,
+1068,Wazir Singh,IT,Bengaluru,41,39000.0,2024-07-12,8,4.0,2,Resigned,2200.0
+1069,Aarav Sharma,Operations,Mumbai,31,99000.0,2018-11-16,11,3.0,25,On Leave,3900.0
+1070,Arjun Khan,Sales,Mumbai,29,34500.0,2025-09-30,7,4.0,10,Active,1600.0
+1071,Sneha Ahmed,Operations,Bengaluru,38,45500.0,2022-10-04,12,2.0,16,Resigned,2500.0
+1072,Kabir Patel,Sales,Kolkata,36,52000.0,2023-01-24,8,4.0,6,On Leave,9900.0
+1073,Imran Patel,IT,Hyderabad,36,42000.0,2026-01-02,7,1.0,3,Resigned,3200.0
+1074,Rahul Patel,IT,Delhi,50,37000.0,2023-05-10,6,4.0,25,Active,3700.0
+1075,Kabir Patel,Marketing,Bengaluru,33,49000.0,2026-01-24,0,2.0,10,Active,3300.0
+1076,Neha Das,Finance,Bengaluru,43,37000.0,2024-02-25,8,4.0,15,On Leave,3100.0
+1077,Sneha Patel,HR,Kolkata,37,104000.0,2022-08-22,10,3.0,9,Resigned,16100.0
+1078,Aisha Khan,Sales,Pune,53,82000.0,2022-05-31,11,3.0,6,On Leave,6800.0
+1079,Sneha Das,Sales,Mumbai,25,109000.0,2018-06-29,1,5.0,21,Resigned,8500.0
+1080,Sneha Das,IT,Kolkata,48,82500.0,2020-10-01,1,4.0,23,Active,14100.0
+1081,Sneha Das,Operations,Hyderabad,26,111000.0,2020-02-06,9,4.0,3,Active,21400.0
+1082,Kabir Das,Finance,Hyderabad,37,35000.0,2020-09-22,12,4.0,3,On Leave,3400.0
+1083,Sneha Khan,Marketing,Hyderabad,28,90000.0,2024-08-17,8,3.0,4,On Leave,15500.0
+1084,Kabir Ahmed,IT,Bengaluru,28,117000.0,2025-05-09,12,5.0,16,Active,12400.0
+1085,Rahul Khan,Marketing,Pune,49,66000.0,2018-05-12,6,3.0,12,Resigned,4000.0
+1086,Aisha Ahmed,IT,Mumbai,45,51500.0,2020-01-16,3,2.0,5,Active,6700.0
+1087,Aarav Khan,Operations,Kolkata,30,75500.0,2025-05-13,13,5.0,16,Active,10900.0
+1088,Rohan Patel,Sales,Mumbai,48,105000.0,2021-03-19,11,3.0,22,Active,18200.0
+1089,Neha Singh,HR,Hyderabad,53,74500.0,2021-03-29,8,3.0,23,Active,13000.0
+1090,Sneha Patel,Sales,Delhi,53,65000.0,2022-08-28,8,1.0,0,Active,12100.0
+1091,Sneha Sharma,Sales,Mumbai,33,89000.0,2020-10-09,3,2.0,0,On Leave,9500.0
+1092,Rahul Khan,Marketing,Bengaluru,42,68500.0,2018-01-24,6,2.0,4,On Leave,9400.0
+1093,Rohan Patel,Operations,Pune,39,123000.0,2026-08-18,12,4.0,23,Active,23800.0
+1094,Rohan Das,Operations,Pune,23,88000.0,2019-01-01,8,4.0,21,Active,10900.0
+1095,Imran Ahmed,Marketing,Mumbai,58,91000.0,2019-05-08,4,5.0,19,Resigned,8100.0
+1096,Wazir Sharma,Operations,Mumbai,40,28000.0,2024-10-23,15,3.0,22,Resigned,3100.0
+1097,Priya Das,HR,Mumbai,51,122500.0,2023-09-11,1,2.0,14,Active,22900.0
+1098,Rohan Sharma,Operations,Mumbai,23,71000.0,2021-04-07,15,1.0,9,Active,10300.0
+1099,Arjun Singh,Operations,Mumbai,53,97000.0,2024-06-25,11,2.0,20,Active,6800.0
+1100,Arjun Sharma,IT,Pune,37,37500.0,2018-01-15,15,3.0,6,On Leave,1300.0
+1101,Fatima Ahmed,Operations,Bengaluru,46,66500.0,2020-03-25,3,3.0,22,Active,11600.0
+1102,Rahul Singh,Finance,Bengaluru,38,115500.0,2021-06-24,1,2.0,14,Resigned,7100.0
+1103,Fatima Das,Operations,Delhi,48,36000.0,2021-09-21,12,3.0,25,On Leave,3600.0
+1104,Wazir Khan,HR,Bengaluru,28,79500.0,2026-09-28,13,4.0,19,Active,7700.0
+1105,Priya Das,Finance,Delhi,26,116500.0,2018-11-26,5,1.0,1,Active,3800.0
+1106,Imran Ahmed,HR,Bengaluru,54,57000.0,2021-01-03,7,3.0,23,Resigned,9000.0
+1107,Kabir Sharma,Sales,Delhi,55,80000.0,2021-05-21,3,3.0,8,Resigned,9600.0
+1108,Fatima Sharma,Marketing,Bengaluru,44,123000.0,2023-09-23,0,2.0,22,Active,10400.0
+1109,Sneha Ahmed,HR,Mumbai,31,43000.0,2018-07-14,8,2.0,20,Active,4500.0
+1110,Imran Ahmed,Operations,Pune,43,111500.0,2023-11-29,4,5.0,17,Resigned,
+1111,Priya Patel,Finance,Kolkata,24,45500.0,2021-09-28,10,2.0,24,On Leave,4700.0
+1112,Aarav Ahmed,Sales,,49,41500.0,2018-11-26,4,1.0,1,Active,1700.0
+1113,Rahul Patel,Marketing,Hyderabad,32,72000.0,2018-06-02,0,5.0,2,On Leave,2900.0
+1114,Fatima Das,Finance,Kolkata,58,115000.0,2020-08-24,7,2.0,5,Active,3500.0
+1115,Sneha Ahmed,HR,Mumbai,21,38500.0,2018-12-22,8,,12,Active,4000.0
+1116,Rohan Das,HR,Pune,41,81000.0,2020-04-13,3,2.0,15,Active,9000.0
+1117,Sneha Sharma,Marketing,Hyderabad,33,94000.0,2020-02-29,14,3.0,1,Active,14200.0
+1118,Wazir Patel,Finance,Mumbai,33,,2019-03-19,0,5.0,2,Active,2900.0
+1119,Wazir Khan,Operations,Hyderabad,44,31000.0,2022-03-02,3,1.0,14,Active,5400.0
+1120,Aarav Sharma,Sales,Pune,41,75500.0,2023-06-05,7,1.0,23,On Leave,13200.0
+1121,Priya Ahmed,HR,Bengaluru,38,52500.0,2026-06-26,9,5.0,25,Active,8800.0
+1122,Rahul Patel,Finance,Hyderabad,25,42000.0,2023-04-07,4,2.0,13,Active,3500.0
+1123,Aisha Khan,Operations,Hyderabad,34,35500.0,2021-05-11,0,4.0,4,On Leave,5300.0
+1124,Fatima Singh,Operations,Kolkata,25,57000.0,2025-10-19,2,3.0,6,Active,3100.0
+1125,Aarav Sharma,Operations,Hyderabad,40,95000.0,2019-01-24,15,2.0,0,Resigned,18900.0
+1126,Arjun Das,IT,Mumbai,42,84000.0,2025-11-11,1,5.0,10,Active,11400.0
+1127,Fatima Khan,HR,Delhi,43,54000.0,2019-02-27,4,2.0,17,Resigned,1800.0
+1128,Arjun Khan,Marketing,Kolkata,53,33000.0,2025-08-28,13,2.0,16,On Leave,4100.0
+1129,Rohan Singh,Sales,Bengaluru,48,66000.0,2024-09-07,9,2.0,19,On Leave,6700.0
+1130,Neha Ahmed,Marketing,Mumbai,22,117500.0,2024-12-22,5,3.0,11,Active,5400.0
+1131,Arjun Das,Operations,Mumbai,46,114000.0,2022-02-09,2,2.0,25,Active,7300.0
+1132,Aisha Ahmed,HR,Pune,30,117000.0,2019-11-10,5,3.0,22,On Leave,21000.0
+1133,Sneha Patel,Sales,Mumbai,49,64500.0,2023-09-20,11,3.0,20,Resigned,3100.0
+1134,Aisha Singh,Sales,Pune,53,,2024-12-28,8,1.0,0,Active,16200.0
+1135,Priya Ahmed,Finance,Pune,35,30000.0,2025-01-19,11,5.0,23,On Leave,2500.0
+1136,Arjun Patel,Finance,Bengaluru,35,61500.0,2021-08-02,0,4.0,14,Resigned,6700.0
+1137,Sneha Das,IT,Delhi,35,47000.0,2024-09-26,2,2.0,4,Active,4100.0
+1138,Kabir Singh,Operations,Kolkata,28,30000.0,2018-11-13,7,4.0,15,Resigned,2300.0
+1139,Kabir Sharma,Finance,Delhi,40,47500.0,2018-07-02,7,3.0,6,Active,5300.0
+1140,Kabir Sharma,IT,Bengaluru,46,36500.0,2022-05-05,14,1.0,6,Active,2900.0
+1141,Rahul Ahmed,HR,Hyderabad,55,102000.0,2018-12-03,15,4.0,25,Active,4300.0
+1142,Wazir Ahmed,Marketing,Kolkata,29,67500.0,2022-11-05,6,1.0,21,Resigned,9100.0
+1143,Neha Khan,Finance,Mumbai,30,80500.0,2021-12-24,2,1.0,22,Active,12500.0
+1144,Rahul Ahmed,Sales,Delhi,52,99500.0,2021-07-19,1,4.0,0,On Leave,6500.0
+1145,Sneha Khan,Sales,Kolkata,55,119000.0,2024-05-14,1,2.0,6,Active,7200.0
+1146,Sneha Khan,Marketing,Delhi,28,91000.0,2020-02-24,14,4.0,3,Resigned,16300.0
+1147,Neha Patel,Operations,Hyderabad,30,60500.0,2020-12-01,3,2.0,4,Active,10900.0
+1148,Rohan Sharma,Marketing,Bengaluru,31,28000.0,2022-04-19,7,3.0,10,Active,
+1149,Sneha Khan,Finance,Kolkata,57,40500.0,2018-10-14,7,5.0,24,Active,5000.0
+1150,Priya Khan,IT,Kolkata,54,121000.0,2018-04-07,6,1.0,4,Resigned,10200.0
+1151,Aarav Das,Marketing,,36,86500.0,2022-08-19,8,4.0,4,Resigned,14600.0
+1152,Fatima Das,Marketing,,52,107000.0,2019-05-05,13,5.0,17,Active,4100.0
+1153,Aarav Singh,Marketing,Bengaluru,44,61000.0,2018-06-23,12,4.0,20,Resigned,11400.0
+1154,Imran Sharma,HR,,49,79500.0,2018-01-08,8,5.0,7,Active,3200.0
+1155,Rohan Khan,Finance,Delhi,26,72000.0,2024-11-25,10,3.0,10,Active,6100.0
+1156,Fatima Singh,Marketing,Delhi,32,68000.0,2023-10-13,10,3.0,1,Active,13000.0
+1157,Neha Sharma,Sales,Mumbai,46,61000.0,2026-08-22,13,3.0,1,Resigned,11100.0
+1158,Fatima Sharma,Finance,Pune,38,100000.0,2022-08-28,12,4.0,4,Active,19100.0
+1159,Fatima Singh,Operations,Delhi,36,63500.0,2025-11-01,8,1.0,18,Active,11700.0
+1160,Imran Sharma,Sales,Bengaluru,36,60000.0,2020-12-31,11,3.0,12,Active,3100.0
+1161,Rahul Singh,Operations,Mumbai,45,36500.0,2024-06-03,10,2.0,0,Resigned,2300.0
+1162,Rohan Ahmed,HR,Pune,49,43500.0,2020-02-29,14,4.0,4,Active,3300.0
+1163,Rahul Sharma,Operations,Kolkata,46,41000.0,2026-01-05,14,4.0,5,Resigned,6100.0
+1164,Kabir Patel,Sales,Bengaluru,49,102500.0,2020-03-27,4,4.0,1,Active,20100.0
+1165,Imran Singh,Sales,Bengaluru,21,66500.0,2022-09-22,6,4.0,22,Resigned,7000.0
+1166,Kabir Ahmed,Sales,Pune,33,45000.0,2020-10-28,13,3.0,18,Active,6200.0
+1167,Rohan Sharma,Operations,Delhi,55,60000.0,2026-05-13,14,2.0,21,Resigned,9400.0
+1168,Rohan Sharma,Marketing,Hyderabad,24,124500.0,2022-03-18,10,3.0,18,Active,17400.0
+1169,Rahul Sharma,Sales,,43,56000.0,2021-03-06,6,2.0,5,On Leave,9900.0
+1170,Priya Das,Operations,Mumbai,22,83000.0,2020-12-11,7,4.0,3,Resigned,4400.0
+1171,Arjun Khan,Operations,Mumbai,35,103000.0,2021-12-12,15,2.0,5,Resigned,10500.0
+1172,Arjun Ahmed,IT,Pune,32,66500.0,2026-08-05,10,1.0,24,Active,10900.0
+1173,Imran Ahmed,HR,Kolkata,46,54000.0,2021-12-19,1,4.0,21,Active,5500.0
+1174,Neha Sharma,HR,Bengaluru,32,77000.0,2024-01-05,12,4.0,0,Resigned,15400.0
+1175,Wazir Khan,IT,Hyderabad,48,78000.0,2019-01-14,15,2.0,8,Active,8000.0
+1176,Aarav Das,Finance,Hyderabad,49,48000.0,2021-02-04,5,4.0,17,Resigned,8100.0
+1177,Sneha Sharma,Marketing,Kolkata,49,68000.0,2024-04-05,12,1.0,12,Active,3700.0
+1178,Aisha Ahmed,Marketing,Mumbai,33,83000.0,2019-05-07,4,3.0,7,Active,3200.0
+1179,Wazir Das,HR,Pune,50,28000.0,2018-11-13,0,2.0,16,On Leave,1600.0
+1180,Wazir Khan,Operations,Pune,31,30500.0,2025-03-18,8,3.0,11,Resigned,1400.0
+1181,Neha Singh,Finance,Bengaluru,30,,2020-11-13,12,2.0,13,Active,7200.0
+1182,Sneha Das,Operations,Kolkata,44,57500.0,2019-10-29,10,,25,Active,2600.0
+1183,Wazir Sharma,Finance,Mumbai,52,45000.0,2018-07-15,6,4.0,25,Resigned,6300.0
+1184,Imran Ahmed,IT,Delhi,27,45000.0,2025-09-01,15,5.0,24,Resigned,2800.0
+1185,Imran Patel,Sales,Pune,31,49000.0,2020-03-17,11,1.0,14,On Leave,8400.0
+1186,Fatima Das,Sales,Mumbai,41,63500.0,2018-06-08,14,4.0,9,Active,4700.0
+1187,Rahul Singh,HR,Mumbai,52,68500.0,2021-01-20,8,1.0,10,On Leave,8100.0
+1188,Rahul Das,HR,Bengaluru,45,43500.0,2023-12-06,13,1.0,9,Active,2900.0
+1189,Rohan Patel,Sales,Hyderabad,27,114500.0,2025-05-11,14,1.0,12,Resigned,21600.0
+1190,Aarav Das,Finance,Kolkata,39,74000.0,2023-02-18,7,1.0,7,On Leave,4900.0
+1191,Sneha Sharma,Marketing,Mumbai,37,37500.0,2022-07-27,2,1.0,3,On Leave,3200.0
+1192,Sneha Sharma,Marketing,Mumbai,40,61000.0,2021-02-17,5,2.0,24,On Leave,4000.0
+1193,Aarav Ahmed,Operations,Hyderabad,24,114000.0,2024-08-07,1,1.0,2,Active,5800.0
+1194,Aisha Ahmed,Sales,Hyderabad,24,47000.0,2025-03-08,11,3.0,3,Resigned,1800.0
+1195,Aarav Sharma,HR,Delhi,57,66500.0,2018-10-04,9,,20,Resigned,13100.0
+1196,Imran Patel,HR,Delhi,32,59500.0,2026-07-04,15,2.0,20,Active,7700.0
+1197,Arjun Sharma,Finance,Kolkata,28,40000.0,2026-08-09,1,,22,Active,3600.0
+1198,Sneha Das,Sales,Delhi,51,92500.0,2023-07-20,6,5.0,20,Resigned,8900.0
+1199,Rahul Das,Operations,Pune,42,,2021-05-12,7,2.0,17,Active,5000.0
+1200,Sneha Khan,Sales,Delhi,41,122000.0,2018-10-30,4,1.0,13,On Leave,11700.0
