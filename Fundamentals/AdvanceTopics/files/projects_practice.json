@@ -1,0 +1,878 @@
+{
+  "projects": [
+    {
+      "project_id": "P001",
+      "project_name": "Claims Automation",
+      "department": "HR",
+      "budget": 800000,
+      "start_date": "2025-10-25",
+      "status": "Completed"
+    },
+    {
+      "project_id": "P002",
+      "project_name": "Data Pipeline",
+      "department": "Engineering",
+      "budget": 600000,
+      "start_date": "2025-11-02",
+      "status": "Completed"
+    },
+    {
+      "project_id": "P003",
+      "project_name": "Customer Portal",
+      "department": "HR",
+      "budget": 1300000,
+      "start_date": "2025-08-12",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P004",
+      "project_name": "Fraud Detection",
+      "department": "Operations",
+      "budget": 600000,
+      "start_date": "2025-07-17",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P005",
+      "project_name": "API Integration",
+      "department": "Finance",
+      "budget": 1100000,
+      "start_date": "2025-01-23",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P006",
+      "project_name": "Analytics Platform",
+      "department": "Sales",
+      "budget": 300000,
+      "start_date": "2025-09-24",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P007",
+      "project_name": "Cloud Migration",
+      "department": "Finance",
+      "budget": 1400000,
+      "start_date": "2025-08-09",
+      "status": "Active"
+    },
+    {
+      "project_id": "P008",
+      "project_name": "Reporting",
+      "department": "HR",
+      "budget": 1300000,
+      "start_date": "2025-12-06",
+      "status": "Active"
+    },
+    {
+      "project_id": "P009",
+      "project_name": "Claims Automation",
+      "department": "HR",
+      "budget": 1900000,
+      "start_date": "2025-06-08",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P010",
+      "project_name": "Data Pipeline",
+      "department": "Sales",
+      "budget": 1300000,
+      "start_date": "2025-07-26",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P011",
+      "project_name": "Customer Portal",
+      "department": "HR",
+      "budget": 2000000,
+      "start_date": "2025-03-07",
+      "status": "Active"
+    },
+    {
+      "project_id": "P012",
+      "project_name": "Fraud Detection",
+      "department": "Sales",
+      "budget": 1500000,
+      "start_date": "2025-12-13",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P013",
+      "project_name": "API Integration",
+      "department": "Finance",
+      "budget": 1200000,
+      "start_date": "2025-07-27",
+      "status": "On Hold"
+    },
+    {
+      "project_id": "P014",
+      "project_name": "Analytics Platform",
+      "department": "Engineering",
+      "budget": 1200000,
+      "start_date": "2025-05-27",
+      "status": "Active"
+    },
+    {
+      "project_id": "P015",
+      "project_name": "Cloud Migration",
+      "department": "Sales",
+      "budget": 1300000,
+      "start_date": "2025-08-27",
+      "status": "Completed"
+    },
+    {
+      "project_id": "P016",
+      "project_name": "Reporting",
+      "department": "Sales",
+      "budget": 900000,
+      "start_date": "2025-09-19",
+      "status": "Completed"
+    }
+  ],
+  "assignments": [
+    {
+      "employee_id": 1001,
+      "project_id": "P006",
+      "hours_worked": 92,
+      "billable": false
+    },
+    {
+      "employee_id": 1001,
+      "project_id": "P011",
+      "hours_worked": 178,
+      "billable": true
+    },
+    {
+      "employee_id": 1001,
+      "project_id": "P002",
+      "hours_worked": 43,
+      "billable": true
+    },
+    {
+      "employee_id": 1002,
+      "project_id": "P010",
+      "hours_worked": 70,
+      "billable": true
+    },
+    {
+      "employee_id": 1002,
+      "project_id": "P004",
+      "hours_worked": 26,
+      "billable": true
+    },
+    {
+      "employee_id": 1002,
+      "project_id": "P013",
+      "hours_worked": 82,
+      "billable": true
+    },
+    {
+      "employee_id": 1003,
+      "project_id": "P003",
+      "hours_worked": 167,
+      "billable": true
+    },
+    {
+      "employee_id": 1003,
+      "project_id": "P008",
+      "hours_worked": 118,
+      "billable": true
+    },
+    {
+      "employee_id": 1003,
+      "project_id": "P007",
+      "hours_worked": 122,
+      "billable": true
+    },
+    {
+      "employee_id": 1004,
+      "project_id": "P001",
+      "hours_worked": 47,
+      "billable": true
+    },
+    {
+      "employee_id": 1005,
+      "project_id": "P006",
+      "hours_worked": 152,
+      "billable": true
+    },
+    {
+      "employee_id": 1006,
+      "project_id": "P008",
+      "hours_worked": 51,
+      "billable": true
+    },
+    {
+      "employee_id": 1007,
+      "project_id": "P015",
+      "hours_worked": 155,
+      "billable": false
+    },
+    {
+      "employee_id": 1008,
+      "project_id": "P011",
+      "hours_worked": 176,
+      "billable": false
+    },
+    {
+      "employee_id": 1008,
+      "project_id": "P013",
+      "hours_worked": 149,
+      "billable": true
+    },
+    {
+      "employee_id": 1008,
+      "project_id": "P008",
+      "hours_worked": 160,
+      "billable": true
+    },
+    {
+      "employee_id": 1009,
+      "project_id": "P016",
+      "hours_worked": 135,
+      "billable": true
+    },
+    {
+      "employee_id": 1010,
+      "project_id": "P009",
+      "hours_worked": 153,
+      "billable": true
+    },
+    {
+      "employee_id": 1011,
+      "project_id": "P008",
+      "hours_worked": 39,
+      "billable": false
+    },
+    {
+      "employee_id": 1011,
+      "project_id": "P005",
+      "hours_worked": 93,
+      "billable": true
+    },
+    {
+      "employee_id": 1011,
+      "project_id": "P016",
+      "hours_worked": 89,
+      "billable": true
+    },
+    {
+      "employee_id": 1012,
+      "project_id": "P003",
+      "hours_worked": 58,
+      "billable": true
+    },
+    {
+      "employee_id": 1012,
+      "project_id": "P016",
+      "hours_worked": 118,
+      "billable": false
+    },
+    {
+      "employee_id": 1013,
+      "project_id": "P007",
+      "hours_worked": 36,
+      "billable": true
+    },
+    {
+      "employee_id": 1014,
+      "project_id": "P011",
+      "hours_worked": 139,
+      "billable": true
+    },
+    {
+      "employee_id": 1014,
+      "project_id": "P009",
+      "hours_worked": 35,
+      "billable": true
+    },
+    {
+      "employee_id": 1015,
+      "project_id": "P013",
+      "hours_worked": 169,
+      "billable": false
+    },
+    {
+      "employee_id": 1015,
+      "project_id": "P015",
+      "hours_worked": 25,
+      "billable": false
+    },
+    {
+      "employee_id": 1016,
+      "project_id": "P016",
+      "hours_worked": 110,
+      "billable": true
+    },
+    {
+      "employee_id": 1016,
+      "project_id": "P001",
+      "hours_worked": 119,
+      "billable": true
+    },
+    {
+      "employee_id": 1017,
+      "project_id": "P008",
+      "hours_worked": 89,
+      "billable": true
+    },
+    {
+      "employee_id": 1017,
+      "project_id": "P016",
+      "hours_worked": 144,
+      "billable": true
+    },
+    {
+      "employee_id": 1017,
+      "project_id": "P004",
+      "hours_worked": 119,
+      "billable": true
+    },
+    {
+      "employee_id": 1018,
+      "project_id": "P013",
+      "hours_worked": 139,
+      "billable": true
+    },
+    {
+      "employee_id": 1018,
+      "project_id": "P012",
+      "hours_worked": 179,
+      "billable": false
+    },
+    {
+      "employee_id": 1018,
+      "project_id": "P003",
+      "hours_worked": 26,
+      "billable": true
+    },
+    {
+      "employee_id": 1019,
+      "project_id": "P001",
+      "hours_worked": 129,
+      "billable": true
+    },
+    {
+      "employee_id": 1019,
+      "project_id": "P002",
+      "hours_worked": 138,
+      "billable": true
+    },
+    {
+      "employee_id": 1019,
+      "project_id": "P011",
+      "hours_worked": 32,
+      "billable": true
+    },
+    {
+      "employee_id": 1020,
+      "project_id": "P011",
+      "hours_worked": 136,
+      "billable": true
+    },
+    {
+      "employee_id": 1020,
+      "project_id": "P004",
+      "hours_worked": 106,
+      "billable": true
+    },
+    {
+      "employee_id": 1021,
+      "project_id": "P014",
+      "hours_worked": 40,
+      "billable": true
+    },
+    {
+      "employee_id": 1021,
+      "project_id": "P005",
+      "hours_worked": 24,
+      "billable": false
+    },
+    {
+      "employee_id": 1022,
+      "project_id": "P002",
+      "hours_worked": 37,
+      "billable": false
+    },
+    {
+      "employee_id": 1022,
+      "project_id": "P006",
+      "hours_worked": 30,
+      "billable": true
+    },
+    {
+      "employee_id": 1022,
+      "project_id": "P004",
+      "hours_worked": 83,
+      "billable": true
+    },
+    {
+      "employee_id": 1023,
+      "project_id": "P005",
+      "hours_worked": 81,
+      "billable": true
+    },
+    {
+      "employee_id": 1024,
+      "project_id": "P004",
+      "hours_worked": 75,
+      "billable": true
+    },
+    {
+      "employee_id": 1024,
+      "project_id": "P010",
+      "hours_worked": 85,
+      "billable": true
+    },
+    {
+      "employee_id": 1025,
+      "project_id": "P004",
+      "hours_worked": 61,
+      "billable": true
+    },
+    {
+      "employee_id": 1026,
+      "project_id": "P001",
+      "hours_worked": 99,
+      "billable": false
+    },
+    {
+      "employee_id": 1027,
+      "project_id": "P013",
+      "hours_worked": 70,
+      "billable": true
+    },
+    {
+      "employee_id": 1027,
+      "project_id": "P007",
+      "hours_worked": 171,
+      "billable": false
+    },
+    {
+      "employee_id": 1027,
+      "project_id": "P012",
+      "hours_worked": 180,
+      "billable": true
+    },
+    {
+      "employee_id": 1028,
+      "project_id": "P010",
+      "hours_worked": 173,
+      "billable": true
+    },
+    {
+      "employee_id": 1029,
+      "project_id": "P002",
+      "hours_worked": 129,
+      "billable": false
+    },
+    {
+      "employee_id": 1029,
+      "project_id": "P006",
+      "hours_worked": 114,
+      "billable": true
+    },
+    {
+      "employee_id": 1029,
+      "project_id": "P009",
+      "hours_worked": 149,
+      "billable": false
+    },
+    {
+      "employee_id": 1030,
+      "project_id": "P001",
+      "hours_worked": 127,
+      "billable": true
+    },
+    {
+      "employee_id": 1030,
+      "project_id": "P014",
+      "hours_worked": 47,
+      "billable": true
+    },
+    {
+      "employee_id": 1031,
+      "project_id": "P015",
+      "hours_worked": 59,
+      "billable": true
+    },
+    {
+      "employee_id": 1031,
+      "project_id": "P012",
+      "hours_worked": 65,
+      "billable": false
+    },
+    {
+      "employee_id": 1032,
+      "project_id": "P009",
+      "hours_worked": 157,
+      "billable": true
+    },
+    {
+      "employee_id": 1032,
+      "project_id": "P010",
+      "hours_worked": 139,
+      "billable": true
+    },
+    {
+      "employee_id": 1032,
+      "project_id": "P013",
+      "hours_worked": 171,
+      "billable": true
+    },
+    {
+      "employee_id": 1033,
+      "project_id": "P008",
+      "hours_worked": 42,
+      "billable": true
+    },
+    {
+      "employee_id": 1033,
+      "project_id": "P014",
+      "hours_worked": 135,
+      "billable": true
+    },
+    {
+      "employee_id": 1034,
+      "project_id": "P013",
+      "hours_worked": 27,
+      "billable": true
+    },
+    {
+      "employee_id": 1034,
+      "project_id": "P006",
+      "hours_worked": 103,
+      "billable": true
+    },
+    {
+      "employee_id": 1035,
+      "project_id": "P007",
+      "hours_worked": 86,
+      "billable": true
+    },
+    {
+      "employee_id": 1035,
+      "project_id": "P006",
+      "hours_worked": 91,
+      "billable": false
+    },
+    {
+      "employee_id": 1036,
+      "project_id": "P009",
+      "hours_worked": 152,
+      "billable": true
+    },
+    {
+      "employee_id": 1036,
+      "project_id": "P016",
+      "hours_worked": 41,
+      "billable": true
+    },
+    {
+      "employee_id": 1036,
+      "project_id": "P001",
+      "hours_worked": 124,
+      "billable": true
+    },
+    {
+      "employee_id": 1037,
+      "project_id": "P008",
+      "hours_worked": 145,
+      "billable": true
+    },
+    {
+      "employee_id": 1037,
+      "project_id": "P012",
+      "hours_worked": 24,
+      "billable": true
+    },
+    {
+      "employee_id": 1037,
+      "project_id": "P016",
+      "hours_worked": 95,
+      "billable": true
+    },
+    {
+      "employee_id": 1038,
+      "project_id": "P008",
+      "hours_worked": 168,
+      "billable": true
+    },
+    {
+      "employee_id": 1038,
+      "project_id": "P005",
+      "hours_worked": 141,
+      "billable": false
+    },
+    {
+      "employee_id": 1039,
+      "project_id": "P012",
+      "hours_worked": 160,
+      "billable": true
+    },
+    {
+      "employee_id": 1039,
+      "project_id": "P007",
+      "hours_worked": 110,
+      "billable": false
+    },
+    {
+      "employee_id": 1039,
+      "project_id": "P016",
+      "hours_worked": 136,
+      "billable": true
+    },
+    {
+      "employee_id": 1040,
+      "project_id": "P009",
+      "hours_worked": 50,
+      "billable": false
+    },
+    {
+      "employee_id": 1040,
+      "project_id": "P004",
+      "hours_worked": 69,
+      "billable": true
+    },
+    {
+      "employee_id": 1041,
+      "project_id": "P006",
+      "hours_worked": 69,
+      "billable": true
+    },
+    {
+      "employee_id": 1042,
+      "project_id": "P016",
+      "hours_worked": 170,
+      "billable": false
+    },
+    {
+      "employee_id": 1042,
+      "project_id": "P005",
+      "hours_worked": 172,
+      "billable": true
+    },
+    {
+      "employee_id": 1042,
+      "project_id": "P012",
+      "hours_worked": 45,
+      "billable": true
+    },
+    {
+      "employee_id": 1043,
+      "project_id": "P008",
+      "hours_worked": 65,
+      "billable": true
+    },
+    {
+      "employee_id": 1043,
+      "project_id": "P006",
+      "hours_worked": 23,
+      "billable": false
+    },
+    {
+      "employee_id": 1044,
+      "project_id": "P005",
+      "hours_worked": 33,
+      "billable": false
+    },
+    {
+      "employee_id": 1044,
+      "project_id": "P016",
+      "hours_worked": 94,
+      "billable": false
+    },
+    {
+      "employee_id": 1044,
+      "project_id": "P001",
+      "hours_worked": 52,
+      "billable": false
+    },
+    {
+      "employee_id": 1045,
+      "project_id": "P004",
+      "hours_worked": 23,
+      "billable": false
+    },
+    {
+      "employee_id": 1045,
+      "project_id": "P014",
+      "hours_worked": 92,
+      "billable": true
+    },
+    {
+      "employee_id": 1046,
+      "project_id": "P015",
+      "hours_worked": 67,
+      "billable": true
+    },
+    {
+      "employee_id": 1046,
+      "project_id": "P006",
+      "hours_worked": 84,
+      "billable": true
+    },
+    {
+      "employee_id": 1047,
+      "project_id": "P003",
+      "hours_worked": 122,
+      "billable": true
+    },
+    {
+      "employee_id": 1048,
+      "project_id": "P002",
+      "hours_worked": 58,
+      "billable": true
+    },
+    {
+      "employee_id": 1049,
+      "project_id": "P010",
+      "hours_worked": 50,
+      "billable": false
+    },
+    {
+      "employee_id": 1049,
+      "project_id": "P002",
+      "hours_worked": 126,
+      "billable": false
+    },
+    {
+      "employee_id": 1049,
+      "project_id": "P004",
+      "hours_worked": 172,
+      "billable": false
+    },
+    {
+      "employee_id": 1050,
+      "project_id": "P013",
+      "hours_worked": 135,
+      "billable": true
+    },
+    {
+      "employee_id": 1051,
+      "project_id": "P014",
+      "hours_worked": 165,
+      "billable": false
+    },
+    {
+      "employee_id": 1051,
+      "project_id": "P005",
+      "hours_worked": 35,
+      "billable": false
+    },
+    {
+      "employee_id": 1052,
+      "project_id": "P004",
+      "hours_worked": 180,
+      "billable": true
+    },
+    {
+      "employee_id": 1052,
+      "project_id": "P013",
+      "hours_worked": 87,
+      "billable": false
+    },
+    {
+      "employee_id": 1052,
+      "project_id": "P016",
+      "hours_worked": 40,
+      "billable": true
+    },
+    {
+      "employee_id": 1053,
+      "project_id": "P006",
+      "hours_worked": 161,
+      "billable": true
+    },
+    {
+      "employee_id": 1054,
+      "project_id": "P001",
+      "hours_worked": 124,
+      "billable": true
+    },
+    {
+      "employee_id": 1055,
+      "project_id": "P016",
+      "hours_worked": 79,
+      "billable": true
+    },
+    {
+      "employee_id": 1055,
+      "project_id": "P005",
+      "hours_worked": 92,
+      "billable": false
+    },
+    {
+      "employee_id": 1055,
+      "project_id": "P001",
+      "hours_worked": 136,
+      "billable": true
+    },
+    {
+      "employee_id": 1056,
+      "project_id": "P008",
+      "hours_worked": 180,
+      "billable": false
+    },
+    {
+      "employee_id": 1056,
+      "project_id": "P015",
+      "hours_worked": 70,
+      "billable": true
+    },
+    {
+      "employee_id": 1056,
+      "project_id": "P005",
+      "hours_worked": 49,
+      "billable": false
+    },
+    {
+      "employee_id": 1057,
+      "project_id": "P005",
+      "hours_worked": 88,
+      "billable": true
+    },
+    {
+      "employee_id": 1058,
+      "project_id": "P002",
+      "hours_worked": 62,
+      "billable": true
+    },
+    {
+      "employee_id": 1059,
+      "project_id": "P010",
+      "hours_worked": 139,
+      "billable": false
+    },
+    {
+      "employee_id": 1059,
+      "project_id": "P008",
+      "hours_worked": 97,
+      "billable": false
+    },
+    {
+      "employee_id": 1059,
+      "project_id": "P002",
+      "hours_worked": 123,
+      "billable": true
+    },
+    {
+      "employee_id": 1060,
+      "project_id": "P016",
+      "hours_worked": 173,
+      "billable": true
+    },
+    {
+      "employee_id": 1060,
+      "project_id": "P008",
+      "hours_worked": 130,
+      "billable": false
+    },
+    {
+      "employee_id": 1060,
+      "project_id": "P002",
+      "hours_worked": 102,
+      "billable": false
+    }
+  ]
+}
