@@ -1,0 +1,164 @@
+{
+  "departments": [
+    {
+      "column_name": "department_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "department_name",
+      "column_position": 2,
+      "data_type": "varchar"
+    }
+  ],
+  "categories": [
+    {
+      "column_name": "category_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "category_department_id",
+      "column_position": 2,
+      "data_type": "int"
+    },
+    {
+      "column_name": "category_name",
+      "column_position": 3,
+      "data_type": "varchar"
+    }
+  ],
+  "products": [
+    {
+      "column_name": "product_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "product_category_id",
+      "column_position": 2,
+      "data_type": "int"
+    },
+    {
+      "column_name": "product_name",
+      "column_position": 3,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "product_description",
+      "column_position": 4,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "product_price",
+      "column_position": 5,
+      "data_type": "decimal"
+    },
+    {
+      "column_name": "product_stock",
+      "column_position": 6,
+      "data_type": "int"
+    }
+  ],
+  "customers": [
+    {
+      "column_name": "customer_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "customer_fname",
+      "column_position": 2,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_lname",
+      "column_position": 3,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_email",
+      "column_position": 4,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_password",
+      "column_position": 5,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_street",
+      "column_position": 6,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_city",
+      "column_position": 7,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_state",
+      "column_position": 8,
+      "data_type": "varchar"
+    },
+    {
+      "column_name": "customer_zipcode",
+      "column_position": 9,
+      "data_type": "varchar"
+    }
+  ],
+  "orders": [
+    {
+      "column_name": "order_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_date",
+      "column_position": 2,
+      "data_type": "datetime"
+    },
+    {
+      "column_name": "order_customer_id",
+      "column_position": 3,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_status",
+      "column_position": 4,
+      "data_type": "varchar"
+    }
+  ],
+  "order_items": [
+    {
+      "column_name": "order_item_id",
+      "column_position": 1,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_item_order_id",
+      "column_position": 2,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_item_product_id",
+      "column_position": 3,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_item_quantity",
+      "column_position": 4,
+      "data_type": "int"
+    },
+    {
+      "column_name": "order_item_subtotal",
+      "column_position": 5,
+      "data_type": "decimal"
+    },
+    {
+      "column_name": "order_item_product_price",
+      "column_position": 6,
+      "data_type": "decimal"
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+[
+    {
+        "product_id":1,
+        "product_category_id":82,
+        "product_name":"Product 001",
+        "product_description":"Product 001 sample description",
+        "product_price":287.21,
+        "product_stock":379
+    },
+    {
+        "product_id":2,
+        "product_category_id":32,
+        "product_name":"Product 002",
+        "product_description":"Product 002 sample description",
+        "product_price":565.79,
+        "product_stock":377
+    },
+    {
+        "product_id":3,
+        "product_category_id":87,
+        "product_name":"Product 003",
+        "product_description":"Product 003 sample description",
+        "product_price":1854.26,
+        "product_stock":279
+    },
+    {
+        "product_id":4,
+        "product_category_id":76,
+        "product_name":"Product 004",
+        "product_description":"Product 004 sample description",
+        "product_price":1060.59,
+        "product_stock":15
+    },
+    {
+        "product_id":5,
+        "product_category_id":28,
+        "product_name":"Product 005",
+        "product_description":"Product 005 sample description",
+        "product_price":589.33,
+        "product_stock":308
+    },
+    {
+        "product_id":6,
+        "product_category_id":72,
+        "product_name":"Product 006",
+        "product_description":"Product 006 sample description",
+        "product_price":505.11,
+        "product_stock":332
+    },
+    {
+        "product_id":7,
+        "product_category_id":29,
+        "product_name":"Product 007",
+        "product_description":"Product 007 sample description",
+        "product_price":1128.53,
+        "product_stock":142
+    },
+    {
+        "product_id":8,
+        "product_category_id":98,
+        "product_name":"Product 008",
+        "product_description":"Product 008 sample description",
+        "product_price":2016.49,
+        "product_stock":357
+    },
+    {
+        "product_id":9,
+        "product_category_id":44,
+        "product_name":"Product 009",
+        "product_description":"Product 009 sample description",
+        "product_price":701.9,
+        "product_stock":110
+    },
+    {
+        "product_id":10,
+        "product_category_id":14,
+        "product_name":"Product 010",
+        "product_description":"Product 010 sample description",
+        "product_price":240.94,
+        "product_stock":49
+    },
+    {
+        "product_id":11,
+        "product_category_id":45,
+        "product_name":"Product 011",
+        "product_description":"Product 011 sample description",
+        "product_price":1513.28,
+        "product_stock":22
+    },
+    {
+        "product_id":12,
+        "product_category_id":69,
+        "product_name":"Product 012",
+        "product_description":"Product 012 sample description",
+        "product_price":320.82,
+        "product_stock":193
+    },
+    {
+        "product_id":13,
+        "product_category_id":71,
+        "product_name":"Product 013",
+        "product_description":"Product 013 sample description",
+        "product_price":740.01,
+        "product_stock":321
+    },
+    {
+        "product_id":14,
+        "product_category_id":74,
+        "product_name":"Product 014",
+        "product_description":"Product 014 sample description",
+        "product_price":488.8,
+        "product_stock":35
+    },
+    {
+        "product_id":15,
+        "product_category_id":85,
+        "product_name":"Product 015",
+        "product_description":"Product 015 sample description",
+        "product_price":577.47,
+        "product_stock":148
+    },
+    {
+        "product_id":16,
+        "product_category_id":30,
+        "product_name":"Product 016",
+        "product_description":"Product 016 sample description",
+        "product_price":2167.54,
+        "product_stock":194
+    },
+    {
+        "product_id":17,
+        "product_category_id":59,
+        "product_name":"Product 017",
+        "product_description":"Product 017 sample description",
+        "product_price":1592.85,
+        "product_stock":186
+    },
+    {
+        "product_id":18,
+        "product_category_id":48,
+        "product_name":"Product 018",
+        "product_description":"Product 018 sample description",
+        "product_price":894.62,
+        "product_stock":343
+    },
+    {
+        "product_id":19,
+        "product_category_id":90,
+        "product_name":"Product 019",
+        "product_description":"Product 019 sample description",
+        "product_price":2342.27,
+        "product_stock":331
+    },
+    {
+        "product_id":20,
+        "product_category_id":78,
+        "product_name":"Product 020",
+        "product_description":"Product 020 sample description",
+        "product_price":1591.1,
+        "product_stock":273
+    },
+    {
+        "product_id":21,
+        "product_category_id":21,
+        "product_name":"Product 021",
+        "product_description":"Product 021 sample description",
+        "product_price":1161.03,
+        "product_stock":138
+    },
+    {
+        "product_id":22,
+        "product_category_id":88,
+        "product_name":"Product 022",
+        "product_description":"Product 022 sample description",
+        "product_price":817.46,
+        "product_stock":393
+    },
+    {
+        "product_id":23,
+        "product_category_id":30,
+        "product_name":"Product 023",
+        "product_description":"Product 023 sample description",
+        "product_price":2056.29,
+        "product_stock":161
+    },
+    {
+        "product_id":24,
+        "product_category_id":35,
+        "product_name":"Product 024",
+        "product_description":"Product 024 sample description",
+        "product_price":174.81,
+        "product_stock":290
+    },
+    {
+        "product_id":25,
+        "product_category_id":28,
+        "product_name":"Product 025",
+        "product_description":"Product 025 sample description",
+        "product_price":1642.04,
+        "product_stock":202
+    },
+    {
+        "product_id":26,
+        "product_category_id":19,
+        "product_name":"Product 026",
+        "product_description":"Product 026 sample description",
+        "product_price":669.55,
+        "product_stock":126
+    },
+    {
+        "product_id":27,
+        "product_category_id":96,
+        "product_name":"Product 027",
+        "product_description":"Product 027 sample description",
+        "product_price":1465.62,
+        "product_stock":298
+    },
+    {
+        "product_id":28,
+        "product_category_id":47,
+        "product_name":"Product 028",
+        "product_description":"Product 028 sample description",
+        "product_price":556.11,
+        "product_stock":70
+    },
+    {
+        "product_id":29,
+        "product_category_id":12,
+        "product_name":"Product 029",
+        "product_description":"Product 029 sample description",
+        "product_price":1891.9,
+        "product_stock":56
+    },
+    {
+        "product_id":30,
+        "product_category_id":81,
+        "product_name":"Product 030",
+        "product_description":"Product 030 sample description",
+        "product_price":408.36,
+        "product_stock":348
+    },
+    {
+        "product_id":31,
+        "product_category_id":77,
+        "product_name":"Product 031",
+        "product_description":"Product 031 sample description",
+        "product_price":168.18,
+        "product_stock":195
+    },
+    {
+        "product_id":32,
+        "product_category_id":68,
+        "product_name":"Product 032",
+        "product_description":"Product 032 sample description",
+        "product_price":636.02,
+        "product_stock":283
+    },
+    {
+        "product_id":33,
+        "product_category_id":88,
+        "product_name":"Product 033",
+        "product_description":"Product 033 sample description",
+        "product_price":1804.6,
+        "product_stock":349
+    },
+    {
+        "product_id":34,
+        "product_category_id":99,
+        "product_name":"Product 034",
+        "product_description":"Product 034 sample description",
+        "product_price":1605.99,
+        "product_stock":57
+    },
+    {
+        "product_id":35,
+        "product_category_id":56,
+        "product_name":"Product 035",
+        "product_description":"Product 035 sample description",
+        "product_price":403.81,
+        "product_stock":1
+    },
+    {
+        "product_id":36,
+        "product_category_id":65,
+        "product_name":"Product 036",
+        "product_description":"Product 036 sample description",
+        "product_price":1907.29,
+        "product_stock":259
+    },
+    {
+        "product_id":37,
+        "product_category_id":81,
+        "product_name":"Product 037",
+        "product_description":"Product 037 sample description",
+        "product_price":753.13,
+        "product_stock":327
+    },
+    {
+        "product_id":38,
+        "product_category_id":20,
+        "product_name":"Product 038",
+        "product_description":"Product 038 sample description",
+        "product_price":941.05,
+        "product_stock":82
+    },
+    {
+        "product_id":39,
+        "product_category_id":77,
+        "product_name":"Product 039",
+        "product_description":"Product 039 sample description",
+        "product_price":817.15,
+        "product_stock":9
+    },
+    {
+        "product_id":40,
+        "product_category_id":47,
+        "product_name":"Product 040",
+        "product_description":"Product 040 sample description",
+        "product_price":2198.02,
+        "product_stock":157
+    },
+    {
+        "product_id":41,
+        "product_category_id":8,
+        "product_name":"Product 041",
+        "product_description":"Product 041 sample description",
+        "product_price":609.77,
+        "product_stock":290
+    },
+    {
+        "product_id":42,
+        "product_category_id":11,
+        "product_name":"Product 042",
+        "product_description":"Product 042 sample description",
+        "product_price":1832.45,
+        "product_stock":35
+    },
+    {
+        "product_id":43,
+        "product_category_id":17,
+        "product_name":"Product 043",
+        "product_description":"Product 043 sample description",
+        "product_price":1652.78,
+        "product_stock":281
+    },
+    {
+        "product_id":44,
+        "product_category_id":34,
+        "product_name":"Product 044",
+        "product_description":"Product 044 sample description",
+        "product_price":1323.91,
+        "product_stock":310
+    },
+    {
+        "product_id":45,
+        "product_category_id":28,
+        "product_name":"Product 045",
+        "product_description":"Product 045 sample description",
+        "product_price":2322.99,
+        "product_stock":386
+    },
+    {
+        "product_id":46,
+        "product_category_id":92,
+        "product_name":"Product 046",
+        "product_description":"Product 046 sample description",
+        "product_price":786.17,
+        "product_stock":343
+    },
+    {
+        "product_id":47,
+        "product_category_id":57,
+        "product_name":"Product 047",
+        "product_description":"Product 047 sample description",
+        "product_price":2250.04,
+        "product_stock":231
+    },
+    {
+        "product_id":48,
+        "product_category_id":32,
+        "product_name":"Product 048",
+        "product_description":"Product 048 sample description",
+        "product_price":569.5,
+        "product_stock":173
+    },
+    {
+        "product_id":49,
+        "product_category_id":76,
+        "product_name":"Product 049",
+        "product_description":"Product 049 sample description",
+        "product_price":1389.26,
+        "product_stock":301
+    },
+    {
+        "product_id":50,
+        "product_category_id":1,
+        "product_name":"Product 050",
+        "product_description":"Product 050 sample description",
+        "product_price":186.77,
+        "product_stock":323
+    },
+    {
+        "product_id":51,
+        "product_category_id":30,
+        "product_name":"Product 051",
+        "product_description":"Product 051 sample description",
+        "product_price":177.83,
+        "product_stock":16
+    },
+    {
+        "product_id":52,
+        "product_category_id":10,
+        "product_name":"Product 052",
+        "product_description":"Product 052 sample description",
+        "product_price":1290.25,
+        "product_stock":142
+    },
+    {
+        "product_id":53,
+        "product_category_id":28,
+        "product_name":"Product 053",
+        "product_description":"Product 053 sample description",
+        "product_price":1352.69,
+        "product_stock":370
+    },
+    {
+        "product_id":54,
+        "product_category_id":32,
+        "product_name":"Product 054",
+        "product_description":"Product 054 sample description",
+        "product_price":1963.7,
+        "product_stock":208
+    },
+    {
+        "product_id":55,
+        "product_category_id":13,
+        "product_name":"Product 055",
+        "product_description":"Product 055 sample description",
+        "product_price":251.36,
+        "product_stock":220
+    },
+    {
+        "product_id":56,
+        "product_category_id":55,
+        "product_name":"Product 056",
+        "product_description":"Product 056 sample description",
+        "product_price":1033.64,
+        "product_stock":373
+    },
+    {
+        "product_id":57,
+        "product_category_id":87,
+        "product_name":"Product 057",
+        "product_description":"Product 057 sample description",
+        "product_price":1637.1,
+        "product_stock":330
+    },
+    {
+        "product_id":58,
+        "product_category_id":8,
+        "product_name":"Product 058",
+        "product_description":"Product 058 sample description",
+        "product_price":1012.53,
+        "product_stock":173
+    },
+    {
+        "product_id":59,
+        "product_category_id":32,
+        "product_name":"Product 059",
+        "product_description":"Product 059 sample description",
+        "product_price":487.06,
+        "product_stock":274
+    },
+    {
+        "product_id":60,
+        "product_category_id":18,
+        "product_name":"Product 060",
+        "product_description":"Product 060 sample description",
+        "product_price":1060.49,
+        "product_stock":142
+    },
+    {
+        "product_id":61,
+        "product_category_id":32,
+        "product_name":"Product 061",
+        "product_description":"Product 061 sample description",
+        "product_price":2187.47,
+        "product_stock":38
+    },
+    {
+        "product_id":62,
+        "product_category_id":71,
+        "product_name":"Product 062",
+        "product_description":"Product 062 sample description",
+        "product_price":253.79,
+        "product_stock":333
+    },
+    {
+        "product_id":63,
+        "product_category_id":12,
+        "product_name":"Product 063",
+        "product_description":"Product 063 sample description",
+        "product_price":2316.65,
+        "product_stock":121
+    },
+    {
+        "product_id":64,
+        "product_category_id":53,
+        "product_name":"Product 064",
+        "product_description":"Product 064 sample description",
+        "product_price":1219.25,
+        "product_stock":109
+    },
+    {
+        "product_id":65,
+        "product_category_id":8,
+        "product_name":"Product 065",
+        "product_description":"Product 065 sample description",
+        "product_price":419.95,
+        "product_stock":1
+    },
+    {
+        "product_id":66,
+        "product_category_id":34,
+        "product_name":"Product 066",
+        "product_description":"Product 066 sample description",
+        "product_price":2317.03,
+        "product_stock":232
+    },
+    {
+        "product_id":67,
+        "product_category_id":55,
+        "product_name":"Product 067",
+        "product_description":"Product 067 sample description",
+        "product_price":1744.51,
+        "product_stock":374
+    },
+    {
+        "product_id":68,
+        "product_category_id":20,
+        "product_name":"Product 068",
+        "product_description":"Product 068 sample description",
+        "product_price":482.85,
+        "product_stock":111
+    },
+    {
+        "product_id":69,
+        "product_category_id":75,
+        "product_name":"Product 069",
+        "product_description":"Product 069 sample description",
+        "product_price":1841.99,
+        "product_stock":31
+    },
+    {
+        "product_id":70,
+        "product_category_id":8,
+        "product_name":"Product 070",
+        "product_description":"Product 070 sample description",
+        "product_price":134.85,
+        "product_stock":244
+    },
+    {
+        "product_id":71,
+        "product_category_id":8,
+        "product_name":"Product 071",
+        "product_description":"Product 071 sample description",
+        "product_price":2402.34,
+        "product_stock":41
+    },
+    {
+        "product_id":72,
+        "product_category_id":9,
+        "product_name":"Product 072",
+        "product_description":"Product 072 sample description",
+        "product_price":1491.64,
+        "product_stock":345
+    },
+    {
+        "product_id":73,
+        "product_category_id":52,
+        "product_name":"Product 073",
+        "product_description":"Product 073 sample description",
+        "product_price":308.52,
+        "product_stock":291
+    },
+    {
+        "product_id":74,
+        "product_category_id":75,
+        "product_name":"Product 074",
+        "product_description":"Product 074 sample description",
+        "product_price":1490.35,
+        "product_stock":317
+    },
+    {
+        "product_id":75,
+        "product_category_id":54,
+        "product_name":"Product 075",
+        "product_description":"Product 075 sample description",
+        "product_price":1646.86,
+        "product_stock":289
+    },
+    {
+        "product_id":76,
+        "product_category_id":34,
+        "product_name":"Product 076",
+        "product_description":"Product 076 sample description",
+        "product_price":518.61,
+        "product_stock":366
+    },
+    {
+        "product_id":77,
+        "product_category_id":31,
+        "product_name":"Product 077",
+        "product_description":"Product 077 sample description",
+        "product_price":671.38,
+        "product_stock":67
+    },
+    {
+        "product_id":78,
+        "product_category_id":59,
+        "product_name":"Product 078",
+        "product_description":"Product 078 sample description",
+        "product_price":797.28,
+        "product_stock":384
+    },
+    {
+        "product_id":79,
+        "product_category_id":2,
+        "product_name":"Product 079",
+        "product_description":"Product 079 sample description",
+        "product_price":1151.13,
+        "product_stock":288
+    },
+    {
+        "product_id":80,
+        "product_category_id":10,
+        "product_name":"Product 080",
+        "product_description":"Product 080 sample description",
+        "product_price":1348.71,
+        "product_stock":259
+    },
+    {
+        "product_id":81,
+        "product_category_id":17,
+        "product_name":"Product 081",
+        "product_description":"Product 081 sample description",
+        "product_price":2333.82,
+        "product_stock":35
+    },
+    {
+        "product_id":82,
+        "product_category_id":48,
+        "product_name":"Product 082",
+        "product_description":"Product 082 sample description",
+        "product_price":719.62,
+        "product_stock":224
+    },
+    {
+        "product_id":83,
+        "product_category_id":79,
+        "product_name":"Product 083",
+        "product_description":"Product 083 sample description",
+        "product_price":2459.79,
+        "product_stock":334
+    },
+    {
+        "product_id":84,
+        "product_category_id":86,
+        "product_name":"Product 084",
+        "product_description":"Product 084 sample description",
+        "product_price":2044.59,
+        "product_stock":153
+    },
+    {
+        "product_id":85,
+        "product_category_id":18,
+        "product_name":"Product 085",
+        "product_description":"Product 085 sample description",
+        "product_price":668.52,
+        "product_stock":54
+    },
+    {
+        "product_id":86,
+        "product_category_id":35,
+        "product_name":"Product 086",
+        "product_description":"Product 086 sample description",
+        "product_price":711.57,
+        "product_stock":107
+    },
+    {
+        "product_id":87,
+        "product_category_id":27,
+        "product_name":"Product 087",
+        "product_description":"Product 087 sample description",
+        "product_price":1721.87,
+        "product_stock":135
+    },
+    {
+        "product_id":88,
+        "product_category_id":33,
+        "product_name":"Product 088",
+        "product_description":"Product 088 sample description",
+        "product_price":2264.29,
+        "product_stock":26
+    },
+    {
+        "product_id":89,
+        "product_category_id":82,
+        "product_name":"Product 089",
+        "product_description":"Product 089 sample description",
+        "product_price":1064.7,
+        "product_stock":141
+    },
+    {
+        "product_id":90,
+        "product_category_id":1,
+        "product_name":"Product 090",
+        "product_description":"Product 090 sample description",
+        "product_price":840.56,
+        "product_stock":66
+    },
+    {
+        "product_id":91,
+        "product_category_id":21,
+        "product_name":"Product 091",
+        "product_description":"Product 091 sample description",
+        "product_price":1855.66,
+        "product_stock":282
+    },
+    {
+        "product_id":92,
+        "product_category_id":72,
+        "product_name":"Product 092",
+        "product_description":"Product 092 sample description",
+        "product_price":34.08,
+        "product_stock":38
+    },
+    {
+        "product_id":93,
+        "product_category_id":70,
+        "product_name":"Product 093",
+        "product_description":"Product 093 sample description",
+        "product_price":99.71,
+        "product_stock":189
+    },
+    {
+        "product_id":94,
+        "product_category_id":56,
+        "product_name":"Product 094",
+        "product_description":"Product 094 sample description",
+        "product_price":327.34,
+        "product_stock":157
+    },
+    {
+        "product_id":95,
+        "product_category_id":6,
+        "product_name":"Product 095",
+        "product_description":"Product 095 sample description",
+        "product_price":2248.32,
+        "product_stock":107
+    },
+    {
+        "product_id":96,
+        "product_category_id":86,
+        "product_name":"Product 096",
+        "product_description":"Product 096 sample description",
+        "product_price":265.96,
+        "product_stock":399
+    },
+    {
+        "product_id":97,
+        "product_category_id":80,
+        "product_name":"Product 097",
+        "product_description":"Product 097 sample description",
+        "product_price":1876.2,
+        "product_stock":121
+    },
+    {
+        "product_id":98,
+        "product_category_id":23,
+        "product_name":"Product 098",
+        "product_description":"Product 098 sample description",
+        "product_price":2204.73,
+        "product_stock":12
+    },
+    {
+        "product_id":99,
+        "product_category_id":95,
+        "product_name":"Product 099",
+        "product_description":"Product 099 sample description",
+        "product_price":2311.97,
+        "product_stock":400
+    },
+    {
+        "product_id":100,
+        "product_category_id":86,
+        "product_name":"Product 100",
+        "product_description":"Product 100 sample description",
+        "product_price":2161.52,
+        "product_stock":127
+    }
+]

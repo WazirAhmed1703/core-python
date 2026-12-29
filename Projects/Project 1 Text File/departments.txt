@@ -1,0 +1,100 @@
+1|Electronics
+2|Fashion
+3|Home & Kitchen
+4|Books
+5|Sports
+6|Beauty
+7|Toys
+8|Automotive
+9|Grocery
+10|Office Supplies
+11|Electronics Division 1
+12|Fashion Division 1
+13|Home & Kitchen Division 1
+14|Books Division 1
+15|Sports Division 1
+16|Beauty Division 1
+17|Toys Division 1
+18|Automotive Division 1
+19|Grocery Division 1
+20|Office Supplies Division 2
+21|Electronics Division 2
+22|Fashion Division 2
+23|Home & Kitchen Division 2
+24|Books Division 2
+25|Sports Division 2
+26|Beauty Division 2
+27|Toys Division 2
+28|Automotive Division 2
+29|Grocery Division 2
+30|Office Supplies Division 3
+31|Electronics Division 3
+32|Fashion Division 3
+33|Home & Kitchen Division 3
+34|Books Division 3
+35|Sports Division 3
+36|Beauty Division 3
+37|Toys Division 3
+38|Automotive Division 3
+39|Grocery Division 3
+40|Office Supplies Division 4
+41|Electronics Division 4
+42|Fashion Division 4
+43|Home & Kitchen Division 4
+44|Books Division 4
+45|Sports Division 4
+46|Beauty Division 4
+47|Toys Division 4
+48|Automotive Division 4
+49|Grocery Division 4
+50|Office Supplies Division 5
+51|Electronics Division 5
+52|Fashion Division 5
+53|Home & Kitchen Division 5
+54|Books Division 5
+55|Sports Division 5
+56|Beauty Division 5
+57|Toys Division 5
+58|Automotive Division 5
+59|Grocery Division 5
+60|Office Supplies Division 6
+61|Electronics Division 6
+62|Fashion Division 6
+63|Home & Kitchen Division 6
+64|Books Division 6
+65|Sports Division 6
+66|Beauty Division 6
+67|Toys Division 6
+68|Automotive Division 6
+69|Grocery Division 6
+70|Office Supplies Division 7
+71|Electronics Division 7
+72|Fashion Division 7
+73|Home & Kitchen Division 7
+74|Books Division 7
+75|Sports Division 7
+76|Beauty Division 7
+77|Toys Division 7
+78|Automotive Division 7
+79|Grocery Division 7
+80|Office Supplies Division 8
+81|Electronics Division 8
+82|Fashion Division 8
+83|Home & Kitchen Division 8
+84|Books Division 8
+85|Sports Division 8
+86|Beauty Division 8
+87|Toys Division 8
+88|Automotive Division 8
+89|Grocery Division 8
+90|Office Supplies Division 9
+91|Electronics Division 9
+92|Fashion Division 9
+93|Home & Kitchen Division 9
+94|Books Division 9
+95|Sports Division 9
+96|Beauty Division 9
+97|Toys Division 9
+98|Automotive Division 9
+99|Grocery Division 9
+100|Office Supplies Division 10

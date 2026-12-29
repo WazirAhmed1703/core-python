@@ -1,0 +1,502 @@
+[
+    {
+        "category_id":1,
+        "category_department_id":1,
+        "category_name":"Electronics Category 1"
+    },
+    {
+        "category_id":2,
+        "category_department_id":2,
+        "category_name":"Fashion Category 1"
+    },
+    {
+        "category_id":3,
+        "category_department_id":3,
+        "category_name":"Home & Kitchen Category 1"
+    },
+    {
+        "category_id":4,
+        "category_department_id":4,
+        "category_name":"Books Category 1"
+    },
+    {
+        "category_id":5,
+        "category_department_id":5,
+        "category_name":"Sports Category 1"
+    },
+    {
+        "category_id":6,
+        "category_department_id":6,
+        "category_name":"Beauty Category 1"
+    },
+    {
+        "category_id":7,
+        "category_department_id":7,
+        "category_name":"Toys Category 1"
+    },
+    {
+        "category_id":8,
+        "category_department_id":8,
+        "category_name":"Automotive Category 1"
+    },
+    {
+        "category_id":9,
+        "category_department_id":9,
+        "category_name":"Grocery Category 1"
+    },
+    {
+        "category_id":10,
+        "category_department_id":10,
+        "category_name":"Office Supplies Category 1"
+    },
+    {
+        "category_id":11,
+        "category_department_id":11,
+        "category_name":"Electronics Category 2"
+    },
+    {
+        "category_id":12,
+        "category_department_id":12,
+        "category_name":"Fashion Category 2"
+    },
+    {
+        "category_id":13,
+        "category_department_id":13,
+        "category_name":"Home & Kitchen Category 2"
+    },
+    {
+        "category_id":14,
+        "category_department_id":14,
+        "category_name":"Books Category 2"
+    },
+    {
+        "category_id":15,
+        "category_department_id":15,
+        "category_name":"Sports Category 2"
+    },
+    {
+        "category_id":16,
+        "category_department_id":16,
+        "category_name":"Beauty Category 2"
+    },
+    {
+        "category_id":17,
+        "category_department_id":17,
+        "category_name":"Toys Category 2"
+    },
+    {
+        "category_id":18,
+        "category_department_id":18,
+        "category_name":"Automotive Category 2"
+    },
+    {
+        "category_id":19,
+        "category_department_id":19,
+        "category_name":"Grocery Category 2"
+    },
+    {
+        "category_id":20,
+        "category_department_id":20,
+        "category_name":"Office Supplies Category 2"
+    },
+    {
+        "category_id":21,
+        "category_department_id":21,
+        "category_name":"Electronics Category 3"
+    },
+    {
+        "category_id":22,
+        "category_department_id":22,
+        "category_name":"Fashion Category 3"
+    },
+    {
+        "category_id":23,
+        "category_department_id":23,
+        "category_name":"Home & Kitchen Category 3"
+    },
+    {
+        "category_id":24,
+        "category_department_id":24,
+        "category_name":"Books Category 3"
+    },
+    {
+        "category_id":25,
+        "category_department_id":25,
+        "category_name":"Sports Category 3"
+    },
+    {
+        "category_id":26,
+        "category_department_id":26,
+        "category_name":"Beauty Category 3"
+    },
+    {
+        "category_id":27,
+        "category_department_id":27,
+        "category_name":"Toys Category 3"
+    },
+    {
+        "category_id":28,
+        "category_department_id":28,
+        "category_name":"Automotive Category 3"
+    },
+    {
+        "category_id":29,
+        "category_department_id":29,
+        "category_name":"Grocery Category 3"
+    },
+    {
+        "category_id":30,
+        "category_department_id":30,
+        "category_name":"Office Supplies Category 3"
+    },
+    {
+        "category_id":31,
+        "category_department_id":31,
+        "category_name":"Electronics Category 4"
+    },
+    {
+        "category_id":32,
+        "category_department_id":32,
+        "category_name":"Fashion Category 4"
+    },
+    {
+        "category_id":33,
+        "category_department_id":33,
+        "category_name":"Home & Kitchen Category 4"
+    },
+    {
+        "category_id":34,
+        "category_department_id":34,
+        "category_name":"Books Category 4"
+    },
+    {
+        "category_id":35,
+        "category_department_id":35,
+        "category_name":"Sports Category 4"
+    },
+    {
+        "category_id":36,
+        "category_department_id":36,
+        "category_name":"Beauty Category 4"
+    },
+    {
+        "category_id":37,
+        "category_department_id":37,
+        "category_name":"Toys Category 4"
+    },
+    {
+        "category_id":38,
+        "category_department_id":38,
+        "category_name":"Automotive Category 4"
+    },
+    {
+        "category_id":39,
+        "category_department_id":39,
+        "category_name":"Grocery Category 4"
+    },
+    {
+        "category_id":40,
+        "category_department_id":40,
+        "category_name":"Office Supplies Category 4"
+    },
+    {
+        "category_id":41,
+        "category_department_id":41,
+        "category_name":"Electronics Category 5"
+    },
+    {
+        "category_id":42,
+        "category_department_id":42,
+        "category_name":"Fashion Category 5"
+    },
+    {
+        "category_id":43,
+        "category_department_id":43,
+        "category_name":"Home & Kitchen Category 5"
+    },
+    {
+        "category_id":44,
+        "category_department_id":44,
+        "category_name":"Books Category 5"
+    },
+    {
+        "category_id":45,
+        "category_department_id":45,
+        "category_name":"Sports Category 5"
+    },
+    {
+        "category_id":46,
+        "category_department_id":46,
+        "category_name":"Beauty Category 5"
+    },
+    {
+        "category_id":47,
+        "category_department_id":47,
+        "category_name":"Toys Category 5"
+    },
+    {
+        "category_id":48,
+        "category_department_id":48,
+        "category_name":"Automotive Category 5"
+    },
+    {
+        "category_id":49,
+        "category_department_id":49,
+        "category_name":"Grocery Category 5"
+    },
+    {
+        "category_id":50,
+        "category_department_id":50,
+        "category_name":"Office Supplies Category 5"
+    },
+    {
+        "category_id":51,
+        "category_department_id":51,
+        "category_name":"Electronics Category 6"
+    },
+    {
+        "category_id":52,
+        "category_department_id":52,
+        "category_name":"Fashion Category 6"
+    },
+    {
+        "category_id":53,
+        "category_department_id":53,
+        "category_name":"Home & Kitchen Category 6"
+    },
+    {
+        "category_id":54,
+        "category_department_id":54,
+        "category_name":"Books Category 6"
+    },
+    {
+        "category_id":55,
+        "category_department_id":55,
+        "category_name":"Sports Category 6"
+    },
+    {
+        "category_id":56,
+        "category_department_id":56,
+        "category_name":"Beauty Category 6"
+    },
+    {
+        "category_id":57,
+        "category_department_id":57,
+        "category_name":"Toys Category 6"
+    },
+    {
+        "category_id":58,
+        "category_department_id":58,
+        "category_name":"Automotive Category 6"
+    },
+    {
+        "category_id":59,
+        "category_department_id":59,
+        "category_name":"Grocery Category 6"
+    },
+    {
+        "category_id":60,
+        "category_department_id":60,
+        "category_name":"Office Supplies Category 6"
+    },
+    {
+        "category_id":61,
+        "category_department_id":61,
+        "category_name":"Electronics Category 7"
+    },
+    {
+        "category_id":62,
+        "category_department_id":62,
+        "category_name":"Fashion Category 7"
+    },
+    {
+        "category_id":63,
+        "category_department_id":63,
+        "category_name":"Home & Kitchen Category 7"
+    },
+    {
+        "category_id":64,
+        "category_department_id":64,
+        "category_name":"Books Category 7"
+    },
+    {
+        "category_id":65,
+        "category_department_id":65,
+        "category_name":"Sports Category 7"
+    },
+    {
+        "category_id":66,
+        "category_department_id":66,
+        "category_name":"Beauty Category 7"
+    },
+    {
+        "category_id":67,
+        "category_department_id":67,
+        "category_name":"Toys Category 7"
+    },
+    {
+        "category_id":68,
+        "category_department_id":68,
+        "category_name":"Automotive Category 7"
+    },
+    {
+        "category_id":69,
+        "category_department_id":69,
+        "category_name":"Grocery Category 7"
+    },
+    {
+        "category_id":70,
+        "category_department_id":70,
+        "category_name":"Office Supplies Category 7"
+    },
+    {
+        "category_id":71,
+        "category_department_id":71,
+        "category_name":"Electronics Category 8"
+    },
+    {
+        "category_id":72,
+        "category_department_id":72,
+        "category_name":"Fashion Category 8"
+    },
+    {
+        "category_id":73,
+        "category_department_id":73,
+        "category_name":"Home & Kitchen Category 8"
+    },
+    {
+        "category_id":74,
+        "category_department_id":74,
+        "category_name":"Books Category 8"
+    },
+    {
+        "category_id":75,
+        "category_department_id":75,
+        "category_name":"Sports Category 8"
+    },
+    {
+        "category_id":76,
+        "category_department_id":76,
+        "category_name":"Beauty Category 8"
+    },
+    {
+        "category_id":77,
+        "category_department_id":77,
+        "category_name":"Toys Category 8"
+    },
+    {
+        "category_id":78,
+        "category_department_id":78,
+        "category_name":"Automotive Category 8"
+    },
+    {
+        "category_id":79,
+        "category_department_id":79,
+        "category_name":"Grocery Category 8"
+    },
+    {
+        "category_id":80,
+        "category_department_id":80,
+        "category_name":"Office Supplies Category 8"
+    },
+    {
+        "category_id":81,
+        "category_department_id":81,
+        "category_name":"Electronics Category 9"
+    },
+    {
+        "category_id":82,
+        "category_department_id":82,
+        "category_name":"Fashion Category 9"
+    },
+    {
+        "category_id":83,
+        "category_department_id":83,
+        "category_name":"Home & Kitchen Category 9"
+    },
+    {
+        "category_id":84,
+        "category_department_id":84,
+        "category_name":"Books Category 9"
+    },
+    {
+        "category_id":85,
+        "category_department_id":85,
+        "category_name":"Sports Category 9"
+    },
+    {
+        "category_id":86,
+        "category_department_id":86,
+        "category_name":"Beauty Category 9"
+    },
+    {
+        "category_id":87,
+        "category_department_id":87,
+        "category_name":"Toys Category 9"
+    },
+    {
+        "category_id":88,
+        "category_department_id":88,
+        "category_name":"Automotive Category 9"
+    },
+    {
+        "category_id":89,
+        "category_department_id":89,
+        "category_name":"Grocery Category 9"
+    },
+    {
+        "category_id":90,
+        "category_department_id":90,
+        "category_name":"Office Supplies Category 9"
+    },
+    {
+        "category_id":91,
+        "category_department_id":91,
+        "category_name":"Electronics Category 10"
+    },
+    {
+        "category_id":92,
+        "category_department_id":92,
+        "category_name":"Fashion Category 10"
+    },
+    {
+        "category_id":93,
+        "category_department_id":93,
+        "category_name":"Home & Kitchen Category 10"
+    },
+    {
+        "category_id":94,
+        "category_department_id":94,
+        "category_name":"Books Category 10"
+    },
+    {
+        "category_id":95,
+        "category_department_id":95,
+        "category_name":"Sports Category 10"
+    },
+    {
+        "category_id":96,
+        "category_department_id":96,
+        "category_name":"Beauty Category 10"
+    },
+    {
+        "category_id":97,
+        "category_department_id":97,
+        "category_name":"Toys Category 10"
+    },
+    {
+        "category_id":98,
+        "category_department_id":98,
+        "category_name":"Automotive Category 10"
+    },
+    {
+        "category_id":99,
+        "category_department_id":99,
+        "category_name":"Grocery Category 10"
+    },
+    {
+        "category_id":100,
+        "category_department_id":100,
+        "category_name":"Office Supplies Category 10"
+    }
+]

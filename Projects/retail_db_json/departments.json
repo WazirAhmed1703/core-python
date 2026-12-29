@@ -1,0 +1,402 @@
+[
+    {
+        "department_id":1,
+        "department_name":"Electronics"
+    },
+    {
+        "department_id":2,
+        "department_name":"Fashion"
+    },
+    {
+        "department_id":3,
+        "department_name":"Home & Kitchen"
+    },
+    {
+        "department_id":4,
+        "department_name":"Books"
+    },
+    {
+        "department_id":5,
+        "department_name":"Sports"
+    },
+    {
+        "department_id":6,
+        "department_name":"Beauty"
+    },
+    {
+        "department_id":7,
+        "department_name":"Toys"
+    },
+    {
+        "department_id":8,
+        "department_name":"Automotive"
+    },
+    {
+        "department_id":9,
+        "department_name":"Grocery"
+    },
+    {
+        "department_id":10,
+        "department_name":"Office Supplies"
+    },
+    {
+        "department_id":11,
+        "department_name":"Electronics Division 1"
+    },
+    {
+        "department_id":12,
+        "department_name":"Fashion Division 1"
+    },
+    {
+        "department_id":13,
+        "department_name":"Home & Kitchen Division 1"
+    },
+    {
+        "department_id":14,
+        "department_name":"Books Division 1"
+    },
+    {
+        "department_id":15,
+        "department_name":"Sports Division 1"
+    },
+    {
+        "department_id":16,
+        "department_name":"Beauty Division 1"
+    },
+    {
+        "department_id":17,
+        "department_name":"Toys Division 1"
+    },
+    {
+        "department_id":18,
+        "department_name":"Automotive Division 1"
+    },
+    {
+        "department_id":19,
+        "department_name":"Grocery Division 1"
+    },
+    {
+        "department_id":20,
+        "department_name":"Office Supplies Division 2"
+    },
+    {
+        "department_id":21,
+        "department_name":"Electronics Division 2"
+    },
+    {
+        "department_id":22,
+        "department_name":"Fashion Division 2"
+    },
+    {
+        "department_id":23,
+        "department_name":"Home & Kitchen Division 2"
+    },
+    {
+        "department_id":24,
+        "department_name":"Books Division 2"
+    },
+    {
+        "department_id":25,
+        "department_name":"Sports Division 2"
+    },
+    {
+        "department_id":26,
+        "department_name":"Beauty Division 2"
+    },
+    {
+        "department_id":27,
+        "department_name":"Toys Division 2"
+    },
+    {
+        "department_id":28,
+        "department_name":"Automotive Division 2"
+    },
+    {
+        "department_id":29,
+        "department_name":"Grocery Division 2"
+    },
+    {
+        "department_id":30,
+        "department_name":"Office Supplies Division 3"
+    },
+    {
+        "department_id":31,
+        "department_name":"Electronics Division 3"
+    },
+    {
+        "department_id":32,
+        "department_name":"Fashion Division 3"
+    },
+    {
+        "department_id":33,
+        "department_name":"Home & Kitchen Division 3"
+    },
+    {
+        "department_id":34,
+        "department_name":"Books Division 3"
+    },
+    {
+        "department_id":35,
+        "department_name":"Sports Division 3"
+    },
+    {
+        "department_id":36,
+        "department_name":"Beauty Division 3"
+    },
+    {
+        "department_id":37,
+        "department_name":"Toys Division 3"
+    },
+    {
+        "department_id":38,
+        "department_name":"Automotive Division 3"
+    },
+    {
+        "department_id":39,
+        "department_name":"Grocery Division 3"
+    },
+    {
+        "department_id":40,
+        "department_name":"Office Supplies Division 4"
+    },
+    {
+        "department_id":41,
+        "department_name":"Electronics Division 4"
+    },
+    {
+        "department_id":42,
+        "department_name":"Fashion Division 4"
+    },
+    {
+        "department_id":43,
+        "department_name":"Home & Kitchen Division 4"
+    },
+    {
+        "department_id":44,
+        "department_name":"Books Division 4"
+    },
+    {
+        "department_id":45,
+        "department_name":"Sports Division 4"
+    },
+    {
+        "department_id":46,
+        "department_name":"Beauty Division 4"
+    },
+    {
+        "department_id":47,
+        "department_name":"Toys Division 4"
+    },
+    {
+        "department_id":48,
+        "department_name":"Automotive Division 4"
+    },
+    {
+        "department_id":49,
+        "department_name":"Grocery Division 4"
+    },
+    {
+        "department_id":50,
+        "department_name":"Office Supplies Division 5"
+    },
+    {
+        "department_id":51,
+        "department_name":"Electronics Division 5"
+    },
+    {
+        "department_id":52,
+        "department_name":"Fashion Division 5"
+    },
+    {
+        "department_id":53,
+        "department_name":"Home & Kitchen Division 5"
+    },
+    {
+        "department_id":54,
+        "department_name":"Books Division 5"
+    },
+    {
+        "department_id":55,
+        "department_name":"Sports Division 5"
+    },
+    {
+        "department_id":56,
+        "department_name":"Beauty Division 5"
+    },
+    {
+        "department_id":57,
+        "department_name":"Toys Division 5"
+    },
+    {
+        "department_id":58,
+        "department_name":"Automotive Division 5"
+    },
+    {
+        "department_id":59,
+        "department_name":"Grocery Division 5"
+    },
+    {
+        "department_id":60,
+        "department_name":"Office Supplies Division 6"
+    },
+    {
+        "department_id":61,
+        "department_name":"Electronics Division 6"
+    },
+    {
+        "department_id":62,
+        "department_name":"Fashion Division 6"
+    },
+    {
+        "department_id":63,
+        "department_name":"Home & Kitchen Division 6"
+    },
+    {
+        "department_id":64,
+        "department_name":"Books Division 6"
+    },
+    {
+        "department_id":65,
+        "department_name":"Sports Division 6"
+    },
+    {
+        "department_id":66,
+        "department_name":"Beauty Division 6"
+    },
+    {
+        "department_id":67,
+        "department_name":"Toys Division 6"
+    },
+    {
+        "department_id":68,
+        "department_name":"Automotive Division 6"
+    },
+    {
+        "department_id":69,
+        "department_name":"Grocery Division 6"
+    },
+    {
+        "department_id":70,
+        "department_name":"Office Supplies Division 7"
+    },
+    {
+        "department_id":71,
+        "department_name":"Electronics Division 7"
+    },
+    {
+        "department_id":72,
+        "department_name":"Fashion Division 7"
+    },
+    {
+        "department_id":73,
+        "department_name":"Home & Kitchen Division 7"
+    },
+    {
+        "department_id":74,
+        "department_name":"Books Division 7"
+    },
+    {
+        "department_id":75,
+        "department_name":"Sports Division 7"
+    },
+    {
+        "department_id":76,
+        "department_name":"Beauty Division 7"
+    },
+    {
+        "department_id":77,
+        "department_name":"Toys Division 7"
+    },
+    {
+        "department_id":78,
+        "department_name":"Automotive Division 7"
+    },
+    {
+        "department_id":79,
+        "department_name":"Grocery Division 7"
+    },
+    {
+        "department_id":80,
+        "department_name":"Office Supplies Division 8"
+    },
+    {
+        "department_id":81,
+        "department_name":"Electronics Division 8"
+    },
+    {
+        "department_id":82,
+        "department_name":"Fashion Division 8"
+    },
+    {
+        "department_id":83,
+        "department_name":"Home & Kitchen Division 8"
+    },
+    {
+        "department_id":84,
+        "department_name":"Books Division 8"
+    },
+    {
+        "department_id":85,
+        "department_name":"Sports Division 8"
+    },
+    {
+        "department_id":86,
+        "department_name":"Beauty Division 8"
+    },
+    {
+        "department_id":87,
+        "department_name":"Toys Division 8"
+    },
+    {
+        "department_id":88,
+        "department_name":"Automotive Division 8"
+    },
+    {
+        "department_id":89,
+        "department_name":"Grocery Division 8"
+    },
+    {
+        "department_id":90,
+        "department_name":"Office Supplies Division 9"
+    },
+    {
+        "department_id":91,
+        "department_name":"Electronics Division 9"
+    },
+    {
+        "department_id":92,
+        "department_name":"Fashion Division 9"
+    },
+    {
+        "department_id":93,
+        "department_name":"Home & Kitchen Division 9"
+    },
+    {
+        "department_id":94,
+        "department_name":"Books Division 9"
+    },
+    {
+        "department_id":95,
+        "department_name":"Sports Division 9"
+    },
+    {
+        "department_id":96,
+        "department_name":"Beauty Division 9"
+    },
+    {
+        "department_id":97,
+        "department_name":"Toys Division 9"
+    },
+    {
+        "department_id":98,
+        "department_name":"Automotive Division 9"
+    },
+    {
+        "department_id":99,
+        "department_name":"Grocery Division 9"
+    },
+    {
+        "department_id":100,
+        "department_name":"Office Supplies Division 10"
+    }
+]

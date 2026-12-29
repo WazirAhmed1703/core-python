@@ -1,0 +1,100 @@
+1|1|Electronics Category 1
+2|2|Fashion Category 1
+3|3|Home & Kitchen Category 1
+4|4|Books Category 1
+5|5|Sports Category 1
+6|6|Beauty Category 1
+7|7|Toys Category 1
+8|8|Automotive Category 1
+9|9|Grocery Category 1
+10|10|Office Supplies Category 1
+11|11|Electronics Category 2
+12|12|Fashion Category 2
+13|13|Home & Kitchen Category 2
+14|14|Books Category 2
+15|15|Sports Category 2
+16|16|Beauty Category 2
+17|17|Toys Category 2
+18|18|Automotive Category 2
+19|19|Grocery Category 2
+20|20|Office Supplies Category 2
+21|21|Electronics Category 3
+22|22|Fashion Category 3
+23|23|Home & Kitchen Category 3
+24|24|Books Category 3
+25|25|Sports Category 3
+26|26|Beauty Category 3
+27|27|Toys Category 3
+28|28|Automotive Category 3
+29|29|Grocery Category 3
+30|30|Office Supplies Category 3
+31|31|Electronics Category 4
+32|32|Fashion Category 4
+33|33|Home & Kitchen Category 4
+34|34|Books Category 4
+35|35|Sports Category 4
+36|36|Beauty Category 4
+37|37|Toys Category 4
+38|38|Automotive Category 4
+39|39|Grocery Category 4
+40|40|Office Supplies Category 4
+41|41|Electronics Category 5
+42|42|Fashion Category 5
+43|43|Home & Kitchen Category 5
+44|44|Books Category 5
+45|45|Sports Category 5
+46|46|Beauty Category 5
+47|47|Toys Category 5
+48|48|Automotive Category 5
+49|49|Grocery Category 5
+50|50|Office Supplies Category 5
+51|51|Electronics Category 6
+52|52|Fashion Category 6
+53|53|Home & Kitchen Category 6
+54|54|Books Category 6
+55|55|Sports Category 6
+56|56|Beauty Category 6
+57|57|Toys Category 6
+58|58|Automotive Category 6
+59|59|Grocery Category 6
+60|60|Office Supplies Category 6
+61|61|Electronics Category 7
+62|62|Fashion Category 7
+63|63|Home & Kitchen Category 7
+64|64|Books Category 7
+65|65|Sports Category 7
+66|66|Beauty Category 7
+67|67|Toys Category 7
+68|68|Automotive Category 7
+69|69|Grocery Category 7
+70|70|Office Supplies Category 7
+71|71|Electronics Category 8
+72|72|Fashion Category 8
+73|73|Home & Kitchen Category 8
+74|74|Books Category 8
+75|75|Sports Category 8
+76|76|Beauty Category 8
+77|77|Toys Category 8
+78|78|Automotive Category 8
+79|79|Grocery Category 8
+80|80|Office Supplies Category 8
+81|81|Electronics Category 9
+82|82|Fashion Category 9
+83|83|Home & Kitchen Category 9
+84|84|Books Category 9
+85|85|Sports Category 9
+86|86|Beauty Category 9
+87|87|Toys Category 9
+88|88|Automotive Category 9
+89|89|Grocery Category 9
+90|90|Office Supplies Category 9
+91|91|Electronics Category 10
+92|92|Fashion Category 10
+93|93|Home & Kitchen Category 10
+94|94|Books Category 10
+95|95|Sports Category 10
+96|96|Beauty Category 10
+97|97|Toys Category 10
+98|98|Automotive Category 10
+99|99|Grocery Category 10
+100|100|Office Supplies Category 10
