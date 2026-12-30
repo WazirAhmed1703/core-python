@@ -24,7 +24,7 @@ if __name__ == "__main__":
         "--output_folder",
         type=str,
         default="retail_db_json",
-        help="Destination folder for JSON files"
+        help="Destination folder for JSON files"    
     )
 
     args = parser.parse_args()
@@ -34,3 +34,5 @@ if __name__ == "__main__":
         schema_path=args.schema_path,
         output_folder=args.output_folder
     )
+
+    #We can use this Module argparse to get input at runtime..

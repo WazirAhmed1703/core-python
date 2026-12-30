@@ -43,23 +43,14 @@ def save_to_json(df, file_name, folder='retail_db_json'):
     )
 
 def process_data(source_folder, schema_path, output_folder):
-
     schemas = load_schema(schema_path)
-
     tables_files = get_files(source_folder)
-
     for file_path in tables_files:
-
         file_name = os.path.splitext(
             os.path.basename(file_path)
         )[0]
-
         column_names = get_column_names(schemas, file_name)
-
         df = load_data(file_path, column_names)
-
         print(f"Shape of {file_name} is {df.shape}")
-
         save_to_json(df, file_name, output_folder)
-
         print(f"{file_name}.json created successfully")

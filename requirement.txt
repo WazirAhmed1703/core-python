@@ -3,3 +3,6 @@ pandas
 pydantic
 requests 
 python-dotenv
+sqlalchemy
+ipython-sql
+psycopg2-binary
